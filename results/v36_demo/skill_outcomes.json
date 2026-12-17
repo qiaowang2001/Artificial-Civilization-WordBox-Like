@@ -1,0 +1,5816 @@
+[
+  {
+    "tick": 3,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      85
+    ],
+    "position_after": [
+      63,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      84
+    ],
+    "position_after": [
+      62,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      43
+    ],
+    "position_after": [
+      31,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      84
+    ],
+    "position_after": [
+      62,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      40
+    ],
+    "position_after": [
+      30,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      42
+    ],
+    "position_after": [
+      97,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      86
+    ],
+    "position_after": [
+      62,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 3,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      40
+    ],
+    "position_after": [
+      30,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      86
+    ],
+    "position_after": [
+      62,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      32,
+      44
+    ],
+    "position_after": [
+      32,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      43
+    ],
+    "position_after": [
+      95,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      40
+    ],
+    "position_after": [
+      29,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      43
+    ],
+    "position_after": [
+      98,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      86
+    ],
+    "position_after": [
+      60,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      42
+    ],
+    "position_after": [
+      29,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 6,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      41
+    ],
+    "position_after": [
+      96,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      33,
+      44
+    ],
+    "position_after": [
+      33,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      43
+    ],
+    "position_after": [
+      93,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      88
+    ],
+    "position_after": [
+      61,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      42
+    ],
+    "position_after": [
+      28,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      40
+    ],
+    "position_after": [
+      28,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      43
+    ],
+    "position_after": [
+      97,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      42
+    ],
+    "position_after": [
+      29,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      40
+    ],
+    "position_after": [
+      96,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 9,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      86
+    ],
+    "position_after": [
+      63,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      91,
+      42
+    ],
+    "position_after": [
+      91,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      89
+    ],
+    "position_after": [
+      62,
+      89
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      42
+    ],
+    "position_after": [
+      26,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      41
+    ],
+    "position_after": [
+      97,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      38
+    ],
+    "position_after": [
+      28,
+      38
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      41
+    ],
+    "position_after": [
+      97,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      40
+    ],
+    "position_after": [
+      95,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      86
+    ],
+    "position_after": [
+      62,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 12,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      27,
+      42
+    ],
+    "position_after": [
+      27,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      40
+    ],
+    "position_after": [
+      26,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      40
+    ],
+    "position_after": [
+      98,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      38
+    ],
+    "position_after": [
+      28,
+      38
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      40
+    ],
+    "position_after": [
+      97,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      44
+    ],
+    "position_after": [
+      31,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      39
+    ],
+    "position_after": [
+      96,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      85
+    ],
+    "position_after": [
+      62,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      40
+    ],
+    "position_after": [
+      26,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 15,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      44
+    ],
+    "position_after": [
+      96,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      40
+    ],
+    "position_after": [
+      26,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      99,
+      41
+    ],
+    "position_after": [
+      99,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      39
+    ],
+    "position_after": [
+      28,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      40
+    ],
+    "position_after": [
+      97,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      44
+    ],
+    "position_after": [
+      30,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      40
+    ],
+    "position_after": [
+      95,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      85
+    ],
+    "position_after": [
+      60,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      40
+    ],
+    "position_after": [
+      26,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      44
+    ],
+    "position_after": [
+      96,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 18,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      99,
+      39
+    ],
+    "position_after": [
+      99,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      40
+    ],
+    "position_after": [
+      30,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      85
+    ],
+    "position_after": [
+      59,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      40
+    ],
+    "position_after": [
+      94,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      85
+    ],
+    "position_after": [
+      58,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      40
+    ],
+    "position_after": [
+      28,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      43
+    ],
+    "position_after": [
+      96,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      89
+    ],
+    "position_after": [
+      60,
+      89
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 21,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      32,
+      45
+    ],
+    "position_after": [
+      32,
+      45
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      84
+    ],
+    "position_after": [
+      61,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      87
+    ],
+    "position_after": [
+      58,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      92,
+      40
+    ],
+    "position_after": [
+      92,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      56,
+      85
+    ],
+    "position_after": [
+      56,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      40
+    ],
+    "position_after": [
+      29,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      89
+    ],
+    "position_after": [
+      60,
+      89
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      32,
+      43
+    ],
+    "position_after": [
+      32,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 24,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      27,
+      42
+    ],
+    "position_after": [
+      27,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      87
+    ],
+    "position_after": [
+      57,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      92,
+      41
+    ],
+    "position_after": [
+      92,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      56,
+      85
+    ],
+    "position_after": [
+      56,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      42
+    ],
+    "position_after": [
+      29,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      32,
+      41
+    ],
+    "position_after": [
+      32,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 27,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      56,
+      85
+    ],
+    "position_after": [
+      56,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      87
+    ],
+    "position_after": [
+      58,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      84
+    ],
+    "position_after": [
+      57,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      43
+    ],
+    "position_after": [
+      26,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 3,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      31,
+      41
+    ],
+    "position_after": [
+      31,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      84
+    ],
+    "position_after": [
+      57,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 30,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      23,
+      42
+    ],
+    "position_after": [
+      23,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      87
+    ],
+    "position_after": [
+      58,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      44
+    ],
+    "position_after": [
+      30,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      43
+    ],
+    "position_after": [
+      93,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      84
+    ],
+    "position_after": [
+      57,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      24,
+      41
+    ],
+    "position_after": [
+      24,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 3,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      84
+    ],
+    "position_after": [
+      57,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      24,
+      41
+    ],
+    "position_after": [
+      24,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 33,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      39
+    ],
+    "position_after": [
+      96,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      92,
+      43
+    ],
+    "position_after": [
+      92,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      55,
+      85
+    ],
+    "position_after": [
+      55,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      27,
+      42
+    ],
+    "position_after": [
+      27,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      43
+    ],
+    "position_after": [
+      25,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      38
+    ],
+    "position_after": [
+      96,
+      38
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      87
+    ],
+    "position_after": [
+      57,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      40
+    ],
+    "position_after": [
+      28,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 36,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      87
+    ],
+    "position_after": [
+      57,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      28,
+      42
+    ],
+    "position_after": [
+      28,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      43
+    ],
+    "position_after": [
+      97,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      43
+    ],
+    "position_after": [
+      25,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      38
+    ],
+    "position_after": [
+      96,
+      38
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      40
+    ],
+    "position_after": [
+      29,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      43
+    ],
+    "position_after": [
+      97,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 39,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      87
+    ],
+    "position_after": [
+      58,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 0,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      42
+    ],
+    "position_after": [
+      30,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 5,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      24,
+      43
+    ],
+    "position_after": [
+      24,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      39
+    ],
+    "position_after": [
+      95,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 9,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      42
+    ],
+    "position_after": [
+      30,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 42,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      42
+    ],
+    "position_after": [
+      29,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      85
+    ],
+    "position_after": [
+      61,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      24,
+      43
+    ],
+    "position_after": [
+      24,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      40
+    ],
+    "position_after": [
+      94,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 9,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      29,
+      42
+    ],
+    "position_after": [
+      29,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 45,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      92,
+      42
+    ],
+    "position_after": [
+      92,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      56,
+      86
+    ],
+    "position_after": [
+      56,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      41
+    ],
+    "position_after": [
+      25,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      87
+    ],
+    "position_after": [
+      62,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 9,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 12,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      30,
+      42
+    ],
+    "position_after": [
+      30,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      92,
+      42
+    ],
+    "position_after": [
+      92,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      89
+    ],
+    "position_after": [
+      61,
+      89
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      41
+    ],
+    "position_after": [
+      95,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 48,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      86
+    ],
+    "position_after": [
+      60,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      86
+    ],
+    "position_after": [
+      61,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 12,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      31,
+      42
+    ],
+    "position_after": [
+      31,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      90,
+      42
+    ],
+    "position_after": [
+      90,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      86
+    ],
+    "position_after": [
+      61,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      86
+    ],
+    "position_after": [
+      57,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 51,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      42
+    ],
+    "position_after": [
+      25,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      42
+    ],
+    "position_after": [
+      95,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      87
+    ],
+    "position_after": [
+      60,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      91,
+      42
+    ],
+    "position_after": [
+      91,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      86
+    ],
+    "position_after": [
+      62,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      42
+    ],
+    "position_after": [
+      97,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      61,
+      87
+    ],
+    "position_after": [
+      61,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      42
+    ],
+    "position_after": [
+      97,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      85
+    ],
+    "position_after": [
+      58,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      42
+    ],
+    "position_after": [
+      25,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 54,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      86
+    ],
+    "position_after": [
+      62,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      88
+    ],
+    "position_after": [
+      60,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      92,
+      42
+    ],
+    "position_after": [
+      92,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      86
+    ],
+    "position_after": [
+      63,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      41
+    ],
+    "position_after": [
+      97,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      42
+    ],
+    "position_after": [
+      98,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      84
+    ],
+    "position_after": [
+      58,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      42
+    ],
+    "position_after": [
+      25,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      42
+    ],
+    "position_after": [
+      93,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      86
+    ],
+    "position_after": [
+      63,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 57,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      42
+    ],
+    "position_after": [
+      96,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      43
+    ],
+    "position_after": [
+      93,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      86
+    ],
+    "position_after": [
+      63,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      41
+    ],
+    "position_after": [
+      97,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      43
+    ],
+    "position_after": [
+      97,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      84
+    ],
+    "position_after": [
+      59,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      43
+    ],
+    "position_after": [
+      26,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      64,
+      86
+    ],
+    "position_after": [
+      64,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      41
+    ],
+    "position_after": [
+      97,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 60,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      87
+    ],
+    "position_after": [
+      63,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      40
+    ],
+    "position_after": [
+      98,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      43
+    ],
+    "position_after": [
+      98,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      84
+    ],
+    "position_after": [
+      59,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      26,
+      43
+    ],
+    "position_after": [
+      26,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      42
+    ],
+    "position_after": [
+      94,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      65,
+      86
+    ],
+    "position_after": [
+      65,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      40
+    ],
+    "position_after": [
+      97,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 63,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      43
+    ],
+    "position_after": [
+      94,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      88
+    ],
+    "position_after": [
+      63,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 15,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      66,
+      86
+    ],
+    "position_after": [
+      66,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      41
+    ],
+    "position_after": [
+      98,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      43
+    ],
+    "position_after": [
+      98,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      84
+    ],
+    "position_after": [
+      60,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 6,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      25,
+      42
+    ],
+    "position_after": [
+      25,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      41
+    ],
+    "position_after": [
+      94,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      65,
+      87
+    ],
+    "position_after": [
+      65,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      39
+    ],
+    "position_after": [
+      97,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 66,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      43
+    ],
+    "position_after": [
+      94,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 15,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      66,
+      87
+    ],
+    "position_after": [
+      66,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      99,
+      42
+    ],
+    "position_after": [
+      99,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 2,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      44
+    ],
+    "position_after": [
+      98,
+      44
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      84
+    ],
+    "position_after": [
+      60,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 6,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      25,
+      42
+    ],
+    "position_after": [
+      25,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      41
+    ],
+    "position_after": [
+      94,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      65,
+      87
+    ],
+    "position_after": [
+      65,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      38
+    ],
+    "position_after": [
+      98,
+      38
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      43
+    ],
+    "position_after": [
+      94,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 69,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      63,
+      88
+    ],
+    "position_after": [
+      63,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      100,
+      42
+    ],
+    "position_after": [
+      100,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      59,
+      87
+    ],
+    "position_after": [
+      59,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      45
+    ],
+    "position_after": [
+      98,
+      45
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      84
+    ],
+    "position_after": [
+      60,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 6,
+    "action": "blocked_energy",
+    "status": "blocked",
+    "reason": "blocked_energy",
+    "goal": "",
+    "position_before": [
+      25,
+      42
+    ],
+    "position_after": [
+      25,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      40
+    ],
+    "position_after": [
+      95,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      65,
+      87
+    ],
+    "position_after": [
+      65,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      98,
+      39
+    ],
+    "position_after": [
+      98,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      86
+    ],
+    "position_after": [
+      58,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      43
+    ],
+    "position_after": [
+      93,
+      43
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      88
+    ],
+    "position_after": [
+      62,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 72,
+    "agent": 15,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      66,
+      87
+    ],
+    "position_after": [
+      66,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      84
+    ],
+    "position_after": [
+      60,
+      84
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      95,
+      40
+    ],
+    "position_after": [
+      95,
+      40
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      65,
+      87
+    ],
+    "position_after": [
+      65,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      99,
+      39
+    ],
+    "position_after": [
+      99,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      86
+    ],
+    "position_after": [
+      58,
+      86
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      42
+    ],
+    "position_after": [
+      93,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      88
+    ],
+    "position_after": [
+      62,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 15,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      66,
+      87
+    ],
+    "position_after": [
+      66,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      100,
+      42
+    ],
+    "position_after": [
+      100,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      85
+    ],
+    "position_after": [
+      57,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 75,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      97,
+      45
+    ],
+    "position_after": [
+      97,
+      45
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 7,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      94,
+      41
+    ],
+    "position_after": [
+      94,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 8,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      65,
+      87
+    ],
+    "position_after": [
+      65,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 10,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      100,
+      39
+    ],
+    "position_after": [
+      100,
+      39
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 11,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      58,
+      85
+    ],
+    "position_after": [
+      58,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 13,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      93,
+      41
+    ],
+    "position_after": [
+      93,
+      41
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 14,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      62,
+      88
+    ],
+    "position_after": [
+      62,
+      88
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 15,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      66,
+      87
+    ],
+    "position_after": [
+      66,
+      87
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 1,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      100,
+      42
+    ],
+    "position_after": [
+      100,
+      42
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 2,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      57,
+      85
+    ],
+    "position_after": [
+      57,
+      85
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 4,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      96,
+      45
+    ],
+    "position_after": [
+      96,
+      45
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  },
+  {
+    "tick": 78,
+    "agent": 5,
+    "action": "blocked_knowledge",
+    "status": "blocked",
+    "reason": "blocked_knowledge",
+    "goal": "artifact:cutting_tool",
+    "position_before": [
+      60,
+      83
+    ],
+    "position_after": [
+      60,
+      83
+    ],
+    "energy_delta": 0.0,
+    "inventory_delta": {},
+    "source": "skill_executor"
+  }
+]

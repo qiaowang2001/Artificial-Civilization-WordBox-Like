@@ -1,0 +1,1078 @@
+tick,agent,intent,base_action,status,reason,learning_reward,energy_delta,position_before,position_after,inventory_delta,source
+1,4,hypothesis,rest,progress,research_travel,0.105,-0.145,"[96, 42]","[96, 43]",{},primary_action
+1,12,base,move,completed,base_action,-0.31,-0.31,"[32, 42]","[32, 41]",{},primary_action
+1,3,base,share,completed,base_action,-0.17,-0.17,"[32, 42]","[32, 42]",{},primary_action
+1,9,base,move,completed,base_action,-0.31,-0.31,"[32, 42]","[32, 41]",{},primary_action
+1,8,base,move,completed,base_action,-0.31,-0.31,"[64, 85]","[64, 84]",{},primary_action
+1,1,base,forage,success,energy_gain,2.0206,0.52059,"[96, 42]","[96, 42]",{},primary_action
+1,5,base,move,completed,base_action,-0.31,-0.31,"[64, 85]","[64, 84]",{},primary_action
+1,10,base,share,completed,base_action,-0.17,-0.17,"[96, 42]","[96, 42]",{},primary_action
+1,14,hypothesis,rest,progress,research_gather,0.01,-0.24,"[64, 85]","[64, 85]","{""stone"": 1}",primary_action
+1,13,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+1,0,base,move,completed,base_action,-0.31,-0.31,"[32, 42]","[32, 41]",{},primary_action
+1,6,base,share,completed,base_action,-0.17,-0.17,"[32, 42]","[32, 42]",{},primary_action
+1,7,base,share,completed,base_action,-0.17,-0.17,"[96, 42]","[96, 42]",{},primary_action
+1,11,base,move,completed,base_action,-0.31,-0.31,"[64, 85]","[64, 86]",{},primary_action
+1,2,base,move,completed,base_action,-0.31,-0.31,"[64, 85]","[65, 85]",{},primary_action
+2,8,goal,rest,progress,goal_started,0.13,-0.12,"[63, 84]","[63, 84]",{},primary_action
+2,4,base,move,completed,base_action,-0.31,-0.31,"[96, 43]","[95, 43]",{},primary_action
+2,6,goal,rest,progress,goal_started,0.13,-0.12,"[31, 42]","[31, 42]",{},primary_action
+2,2,goal,rest,progress,goal_started,0.13,-0.12,"[65, 85]","[65, 85]",{},primary_action
+2,9,goal,rest,progress,goal_started,0.13,-0.12,"[31, 41]","[31, 41]",{},primary_action
+2,3,goal,rest,progress,goal_started,0.13,-0.12,"[31, 42]","[31, 42]",{},primary_action
+2,1,base,forage,success,energy_gain,3.7203,2.22029,"[95, 42]","[95, 42]",{},primary_action
+2,14,base,signal,completed,base_action,-0.17,-0.17,"[63, 85]","[63, 85]",{},primary_action
+2,13,base,move,completed,base_action,-0.31,-0.31,"[95, 41]","[96, 41]",{},primary_action
+2,5,goal,rest,progress,goal_started,0.13,-0.12,"[63, 84]","[63, 84]",{},primary_action
+2,7,goal,rest,progress,goal_started,0.13,-0.12,"[95, 42]","[95, 42]",{},primary_action
+2,11,goal,rest,progress,goal_started,0.13,-0.12,"[64, 86]","[64, 86]",{},primary_action
+2,10,goal,rest,progress,goal_started,0.13,-0.12,"[96, 42]","[96, 42]",{},primary_action
+2,0,goal,rest,progress,goal_started,0.13,-0.12,"[31, 41]","[31, 41]",{},primary_action
+2,12,goal,rest,progress,goal_started,0.13,-0.12,"[31, 41]","[31, 41]",{},primary_action
+3,3,base,share,completed,base_action,-0.17,-0.17,"[31, 42]","[31, 42]",{},primary_action
+3,0,base,share,completed,base_action,-0.17,-0.17,"[31, 42]","[31, 42]",{},primary_action
+3,2,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[64, 85]","[64, 85]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+3,11,base,forage,success,energy_gain,3.014,1.51397,"[63, 86]","[63, 86]",{},primary_action
+3,12,base,move,completed,base_action,-0.31,-0.31,"[30, 41]","[30, 40]",{},primary_action
+3,13,goal,rest,progress,goal_started,0.13,-0.12,"[95, 41]","[95, 41]",{},primary_action
+3,14,goal,rest,progress,goal_started,0.13,-0.12,"[63, 85]","[63, 85]",{},primary_action
+3,4,goal,rest,progress,goal_started,0.13,-0.12,"[95, 42]","[95, 42]",{},primary_action
+3,7,base,signal,completed,base_action,-0.17,-0.17,"[94, 42]","[94, 42]",{},primary_action
+3,10,base,forage,success,energy_gain,4.5,3.35,"[97, 42]","[97, 42]",{},primary_action
+3,9,base,move,completed,base_action,-0.31,-0.31,"[30, 41]","[30, 40]",{},primary_action
+3,5,base,rest,completed,base_action,-0.03,-0.03,"[63, 84]","[63, 84]",{},primary_action
+3,6,base,move,completed,base_action,-0.31,-0.31,"[31, 43]","[31, 42]",{},primary_action
+3,8,base,forage,success,energy_gain,4.5,3.35,"[62, 84]","[62, 84]",{},primary_action
+3,1,need,rest,success,experiment_success,1.03,-0.47,"[95, 42]","[95, 42]","{""charcoal"": 1, ""wood"": -1}",primary_action
+4,1,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+4,5,goal,rest,blocked,no_progress,-0.82,-0.12,"[62, 84]","[62, 84]",{},primary_action
+4,0,goal,rest,blocked,no_progress,-0.82,-0.12,"[31, 42]","[31, 42]",{},primary_action
+4,13,base,move,completed,base_action,-0.31,-0.31,"[95, 41]","[96, 41]",{},primary_action
+4,9,goal,rest,blocked,no_progress,-0.82,-0.12,"[30, 40]","[30, 40]",{},primary_action
+4,11,base,forage,success,energy_gain,2.6433,1.1433,"[62, 86]","[62, 86]",{},primary_action
+4,6,goal,rest,blocked,no_progress,-0.82,-0.12,"[31, 43]","[31, 43]",{},primary_action
+4,7,goal,rest,blocked,no_progress,-0.82,-0.12,"[94, 42]","[94, 42]",{},primary_action
+4,14,base,forage,success,energy_gain,4.5,3.35,"[62, 85]","[62, 85]",{},primary_action
+4,2,base,rest,completed,base_action,-0.03,-0.03,"[63, 85]","[63, 85]",{},primary_action
+4,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+4,10,base,share,completed,base_action,-2.17,-2.17,"[97, 42]","[97, 42]",{},primary_action
+4,12,base,forage,success,energy_gain,4.5,3.35,"[30, 40]","[30, 40]",{},primary_action
+4,8,base,move,completed,base_action,-0.31,-0.31,"[62, 84]","[61, 84]",{},primary_action
+4,3,goal,rest,blocked,no_progress,-0.82,-0.12,"[31, 42]","[31, 42]",{},primary_action
+5,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""wood"": -1}",primary_action
+5,12,goal,rest,blocked,no_progress,-0.82,-0.12,"[30, 41]","[30, 41]",{},primary_action
+5,6,base,share,completed,base_action,-0.17,-0.17,"[31, 43]","[31, 43]",{},primary_action
+5,3,need,rest,progress,research_travel,0.07,-0.18,"[31, 43]","[32, 43]",{},primary_action
+5,4,goal,rest,blocked,no_progress,-0.82,-0.12,"[96, 42]","[96, 42]",{},primary_action
+5,11,base,forage,completed,base_action,-0.1412,-0.1412,"[62, 86]","[62, 86]",{},primary_action
+5,8,base,rest,completed,base_action,-0.03,-0.03,"[61, 85]","[61, 85]",{},primary_action
+5,10,base,rest,completed,base_action,-0.03,-0.03,"[97, 42]","[97, 42]",{},primary_action
+5,5,goal,rest,blocked,no_progress,-0.82,-0.12,"[62, 85]","[62, 85]",{},primary_action
+5,9,need,rest,success,experiment_success,1.03,-0.47,"[30, 41]","[30, 41]","{""charcoal"": 1, ""wood"": -1}",primary_action
+5,13,goal,rest,blocked,no_progress,-0.82,-0.12,"[96, 42]","[96, 42]",{},primary_action
+5,2,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[62, 85]","[62, 85]",{},primary_action
+5,14,base,forage,completed,base_action,-0.17,-0.17,"[62, 86]","[62, 86]",{},primary_action
+5,0,base,move,completed,base_action,-0.31,-0.31,"[31, 43]","[31, 42]",{},primary_action
+5,1,goal,rest,blocked,no_progress,-0.82,-0.12,"[94, 43]","[94, 43]",{},primary_action
+6,8,base,signal,completed,base_action,-0.17,-0.17,"[61, 86]","[61, 86]",{},primary_action
+6,9,need,rest,progress,experiment_failure,-0.22,-0.47,"[30, 40]","[30, 40]","{""charcoal"": -1, ""clay"": -1}",primary_action
+6,6,goal,rest,blocked,no_progress,-0.82,-0.12,"[31, 42]","[31, 42]",{},primary_action
+6,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[62, 86]","[62, 86]","{""charcoal"": -1, ""fiber"": -1}",primary_action
+6,1,need,rest,progress,experiment_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""charcoal"": -1, ""wood"": -1}",primary_action
+6,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""wood"": -1}",primary_action
+6,14,goal,rest,blocked,no_progress,-0.82,-0.12,"[62, 86]","[62, 86]",{},primary_action
+6,0,goal,rest,blocked,no_progress,-0.82,-0.12,"[30, 42]","[30, 42]",{},primary_action
+6,3,base,move,completed,base_action,-0.31,-0.31,"[32, 44]","[32, 45]",{},primary_action
+6,10,base,move,completed,base_action,-0.31,-0.31,"[97, 42]","[98, 42]",{},primary_action
+6,12,need,rest,progress,experiment_failure,-0.22,-0.47,"[30, 42]","[30, 42]","{""ore"": -1, ""wood"": -1}",primary_action
+6,11,base,move,completed,base_action,-0.31,-0.31,"[62, 86]","[61, 86]",{},primary_action
+6,5,base,move,completed,base_action,-0.31,-0.31,"[62, 86]","[61, 86]",{},primary_action
+6,7,base,forage,success,energy_gain,4.5,3.35,"[95, 43]","[95, 43]",{},primary_action
+6,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""wood"": -1}",primary_action
+7,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 41]","[96, 41]","{""grain"": -1}",primary_action
+7,8,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+7,2,hypothesis,rest,progress,research_travel,0.105,-0.145,"[62, 86]","[62, 85]",{},primary_action
+7,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 86]","[62, 86]","{""stone"": -1, ""wood"": -1}",primary_action
+7,3,goal,rest,blocked,no_progress,-0.82,-0.12,"[32, 44]","[32, 44]",{},primary_action
+7,9,need,rest,progress,research_travel,0.07,-0.18,"[29, 40]","[29, 41]",{},primary_action
+7,1,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[93, 42]","[93, 42]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+7,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 43]","[95, 43]","{""grain"": -1}",primary_action
+7,6,need,rest,progress,research_gather,0.01,-0.24,"[31, 42]","[31, 42]","{""stone"": 1}",primary_action
+7,12,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[29, 42]","[29, 42]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+7,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""grain"": -1}",primary_action
+7,11,base,forage,success,energy_gain,4.5,3.35,"[60, 86]","[60, 86]",{},primary_action
+7,5,goal,rest,blocked,no_progress,-0.82,-0.12,"[61, 87]","[61, 87]",{},primary_action
+7,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[29, 42]","[29, 42]","{""stone"": -1}",primary_action
+7,10,base,move,completed,base_action,-0.31,-0.31,"[98, 43]","[98, 44]",{},primary_action
+8,7,base,share,completed,base_action,-0.17,-0.17,"[95, 42]","[95, 42]",{},primary_action
+8,3,need,rest,success,experiment_success,1.03,-0.47,"[32, 44]","[32, 44]","{""charcoal"": 1, ""wood"": -1}",primary_action
+8,0,hypothesis,rest,progress,research_travel,0.07,-0.18,"[29, 43]","[29, 42]",{},primary_action
+8,4,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+8,14,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[62, 86]","[62, 86]","{""grain"": -1}",primary_action
+8,13,base,move,completed,base_action,-0.31,-0.31,"[96, 40]","[96, 41]",{},primary_action
+8,8,base,forage,success,energy_gain,4.5,3.35,"[61, 87]","[61, 87]",{},primary_action
+8,12,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[29, 43]","[29, 43]",{},primary_action
+8,11,base,share,completed,base_action,-2.17,-2.17,"[60, 86]","[60, 86]",{},primary_action
+8,10,base,forage,success,energy_gain,4.5,3.35,"[98, 44]","[98, 44]",{},primary_action
+8,9,need,rest,progress,experiment_failure,-0.22,-0.47,"[29, 40]","[29, 40]","{""clay"": -1}",primary_action
+8,6,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[30, 42]","[30, 42]","{""stone"": -1}",primary_action
+8,1,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[93, 42]","[93, 42]","{""charcoal"": 1, ""wood"": -1}",primary_action
+8,5,need,rest,success,experiment_success,1.03,-0.47,"[61, 87]","[61, 87]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+8,2,goal,rest,blocked,no_progress,-0.82,-0.12,"[61, 85]","[61, 85]",{},primary_action
+9,3,need,rest,success,experiment_success,1.03,-0.47,"[33, 44]","[33, 44]",{},primary_action
+9,7,base,share,completed,base_action,-2.17,-2.17,"[96, 42]","[96, 42]",{},primary_action
+9,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[29, 42]","[29, 42]","{""stone"": -1}",primary_action
+9,4,base,forage,success,energy_gain,4.5,3.35,"[93, 43]","[93, 43]",{},primary_action
+9,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[61, 88]","[61, 88]","{""artifact:frame"": -1}",primary_action
+9,0,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[29, 43]","[29, 43]","{""stone"": -1}",primary_action
+9,14,base,share,completed,base_action,-2.17,-2.17,"[62, 86]","[62, 86]",{},primary_action
+9,13,base,move,completed,base_action,-0.31,-0.31,"[96, 40]","[96, 41]",{},primary_action
+9,8,base,forage,success,energy_gain,2.7087,1.20867,"[61, 87]","[61, 87]",{},primary_action
+9,11,base,forage,success,energy_gain,2.6533,1.15328,"[60, 87]","[60, 87]",{},primary_action
+9,9,need,rest,progress,experiment_failure,-0.22,-0.47,"[29, 40]","[29, 40]","{""wood"": -1}",primary_action
+9,1,base,forage,success,energy_gain,4.5,3.35,"[92, 42]","[92, 42]",{},primary_action
+9,10,base,forage,success,energy_gain,4.5,3.35,"[97, 44]","[97, 44]",{},primary_action
+9,12,goal,rest,blocked,no_progress,-0.82,-0.12,"[29, 43]","[29, 43]",{},primary_action
+9,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[61, 85]","[61, 85]","{""grain"": -1}",primary_action
+10,3,need,rest,progress,experiment_failure,-0.22,-0.47,"[33, 44]","[33, 44]","{""charcoal"": -1, ""wood"": -1}",primary_action
+10,9,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[28, 40]","[28, 40]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+10,0,base,share,completed,base_action,-0.17,-0.17,"[28, 43]","[28, 43]",{},primary_action
+10,13,goal,rest,blocked,no_progress,-0.82,-0.12,"[96, 40]","[96, 40]",{},primary_action
+10,7,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+10,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[92, 42]","[92, 42]","{""charcoal"": -2}",primary_action
+10,12,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[29, 42]","[29, 42]","{""charcoal"": -1, ""fiber"": -1}",primary_action
+10,10,base,forage,success,energy_gain,3.9192,2.41918,"[97, 43]","[97, 43]",{},primary_action
+10,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+10,5,need,rest,success,experiment_success,1.03,-0.47,"[61, 88]","[61, 88]","{""charcoal"": 1, ""wood"": -1}",primary_action
+10,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[93, 43]","[93, 43]","{""wood"": -1}",primary_action
+10,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+10,2,base,signal,completed,base_action,-0.17,-0.17,"[61, 86]","[61, 86]",{},primary_action
+10,6,base,share,completed,base_action,-0.17,-0.17,"[28, 42]","[28, 42]",{},primary_action
+10,14,base,share,completed,base_action,-0.17,-0.17,"[63, 86]","[63, 86]",{},primary_action
+11,14,base,move,completed,base_action,-0.31,-0.31,"[63, 86]","[63, 85]",{},primary_action
+11,9,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[28, 39]","[28, 39]",{},primary_action
+11,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 42]","[93, 42]","{""fiber"": -1}",primary_action
+11,10,base,move,completed,base_action,-0.31,-0.31,"[97, 43]","[97, 42]",{},primary_action
+11,3,need,rest,progress,experiment_failure,-0.22,-0.47,"[33, 43]","[33, 43]","{""ore"": -1}",primary_action
+11,6,base,forage,success,energy_gain,4.5,3.13306,"[27, 42]","[27, 42]",{},primary_action
+11,0,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[27, 43]","[27, 43]","{""herbs"": -1}",primary_action
+11,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 40]","[96, 40]","{""wood"": -1}",primary_action
+11,12,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[30, 42]","[30, 42]","{""fiber"": -1}",primary_action
+11,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[61, 87]","[61, 87]","{""grain"": -1}",primary_action
+11,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 88]","[62, 88]","{""charcoal"": -1}",primary_action
+11,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+11,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+11,4,need,rest,progress,research_travel,0.0425,-0.2075,"[92, 43]","[91, 43]",{},primary_action
+11,7,base,move,completed,base_action,-0.31,-0.31,"[96, 40]","[96, 41]",{},primary_action
+12,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+12,7,base,forage,success,energy_gain,4.5,3.35,"[97, 41]","[97, 41]",{},primary_action
+12,2,need,rest,progress,research_travel,0.105,-0.145,"[61, 87]","[62, 87]",{},primary_action
+12,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""grain"": -1}",primary_action
+12,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+12,13,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[95, 40]","[95, 40]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+12,0,need,rest,success,experiment_success,1.03,-0.47,"[27, 43]","[27, 43]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+12,14,base,forage,success,energy_gain,2.7039,1.20393,"[62, 85]","[62, 85]",{},primary_action
+12,4,goal,rest,blocked,no_progress,-0.82,-0.12,"[91, 42]","[91, 42]",{},primary_action
+12,9,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[28, 39]","[28, 39]","{""charcoal"": 1, ""wood"": -1}",primary_action
+12,10,base,share,completed,base_action,-2.17,-2.17,"[97, 42]","[97, 42]",{},primary_action
+12,6,need,rest,success,experiment_success,1.03,-0.47,"[27, 42]","[27, 42]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+12,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 88]","[62, 88]","{""wood"": -1}",primary_action
+12,12,base,rest,completed,base_action,-0.03,-0.03,"[31, 42]","[31, 42]",{},primary_action
+12,3,need,rest,success,experiment_success,1.03,-0.47,"[34, 43]","[34, 43]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+13,14,need,rest,success,experiment_success,1.03,-0.47,"[62, 86]","[62, 86]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+13,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[91, 42]","[91, 42]","{""stone"": -1, ""wood"": -1}",primary_action
+13,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[27, 42]","[27, 42]","{""artifact:frame"": -1}",primary_action
+13,10,base,move,completed,base_action,-0.31,-0.31,"[97, 41]","[97, 40]",{},primary_action
+13,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""grain"": -1}",primary_action
+13,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[97, 41]","[97, 41]","{""wood"": -1}",primary_action
+13,6,base,forage,success,energy_gain,4.5,3.35,"[26, 42]","[26, 42]",{},primary_action
+13,5,need,rest,progress,research_travel,0.105,-0.145,"[62, 89]","[61, 89]",{},primary_action
+13,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[95, 40]","[95, 40]","{""charcoal"": -1, ""wood"": -1}",primary_action
+13,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[28, 38]","[28, 38]","{""charcoal"": -2}",primary_action
+13,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[62, 88]","[62, 88]","{""grain"": -1}",primary_action
+13,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+13,12,base,signal,completed,base_action,-0.17,-0.17,"[31, 42]","[31, 42]",{},primary_action
+13,3,need,rest,progress,experiment_failure,-0.22,-0.47,"[34, 43]","[34, 43]","{""charcoal"": -1, ""wood"": -1}",primary_action
+13,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+14,11,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+14,10,base,signal,completed,base_action,-0.17,-0.17,"[97, 39]","[97, 39]",{},primary_action
+14,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[61, 87]",{},primary_action
+14,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[28, 38]","[28, 38]","{""fiber"": -1}",primary_action
+14,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 42]","[26, 42]","{""artifact:frame"": -1, ""wood"": -1}",primary_action
+14,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[61, 88]","[61, 88]","{""grain"": -1}",primary_action
+14,4,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[92, 42]","[92, 42]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+14,12,base,signal,completed,base_action,-0.17,-0.17,"[31, 43]","[31, 43]",{},primary_action
+14,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 39]","[95, 39]","{""fiber"": -1}",primary_action
+14,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""herbs"": -1}",primary_action
+14,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 42]","[26, 42]","{""fiber"": -1}",primary_action
+14,14,base,move,completed,base_action,-0.31,-0.31,"[63, 86]","[63, 85]",{},primary_action
+14,5,need,rest,success,experiment_success,1.03,-0.47,"[60, 89]","[60, 89]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+14,3,need,rest,progress,research_travel,0.07,-0.18,"[35, 43]","[34, 43]",{},primary_action
+14,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[97, 41]","[97, 41]","{""grain"": -1}",primary_action
+15,0,base,move,completed,base_action,-0.31,-0.31,"[26, 41]","[26, 40]",{},primary_action
+15,14,base,forage,success,energy_gain,3.6686,2.16858,"[63, 85]","[63, 85]",{},primary_action
+15,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[95, 39]","[95, 39]","{""wood"": -1}",primary_action
+15,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+15,3,need,rest,progress,experiment_failure,-0.22,-0.47,"[35, 43]","[35, 43]","{""stone"": -1}",primary_action
+15,2,base,forage,success,energy_gain,4.5,3.35,"[61, 88]","[61, 88]",{},primary_action
+15,10,base,forage,success,energy_gain,4.5,3.35,"[97, 39]","[97, 39]",{},primary_action
+15,7,need,rest,progress,research_travel,0.105,-0.145,"[97, 41]","[98, 41]",{},primary_action
+15,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+15,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[28, 38]","[28, 38]","{""fiber"": -1, ""grain"": -1}",primary_action
+15,5,goal,rest,blocked,no_progress,-0.82,-0.12,"[59, 88]","[59, 88]",{},primary_action
+15,6,need,rest,progress,research_travel,0.105,-0.145,"[26, 41]","[26, 40]",{},primary_action
+15,12,base,move,completed,base_action,-0.31,-0.31,"[31, 44]","[32, 44]",{},primary_action
+15,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[93, 42]","[93, 42]","{""charcoal"": -1, ""wood"": -1}",primary_action
+15,1,hypothesis,rest,progress,research_travel,0.105,-0.145,"[96, 42]","[96, 43]",{},primary_action
+16,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[61, 87]","[61, 87]","{""fiber"": -1}",primary_action
+16,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 41]","[93, 41]","{""fiber"": -1}",primary_action
+16,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 87]","[60, 87]","{""charcoal"": -1, ""wood"": -1}",primary_action
+16,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 40]","[26, 40]","{""fiber"": -1}",primary_action
+16,8,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+16,10,base,move,completed,base_action,-0.31,-0.31,"[97, 40]","[98, 40]",{},primary_action
+16,14,base,move,completed,base_action,-0.31,-0.31,"[62, 85]","[62, 84]",{},primary_action
+16,7,goal,rest,blocked,no_progress,-0.82,-0.12,"[98, 40]","[98, 40]",{},primary_action
+16,12,base,move,completed,base_action,-0.31,-0.31,"[31, 44]","[32, 44]",{},primary_action
+16,1,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[96, 44]","[96, 44]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+16,3,need,rest,progress,experiment_failure,-0.22,-0.47,"[34, 43]","[34, 43]","{""wood"": -1}",primary_action
+16,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[62, 87]",{},primary_action
+16,6,need,rest,progress,research_gather,0.01,-0.24,"[26, 40]","[26, 40]","{""stone"": 1}",primary_action
+16,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 39]","[96, 39]","{""herbs"": -1}",primary_action
+16,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[28, 38]","[28, 38]","{""herbs"": -1}",primary_action
+17,4,base,forage,success,energy_gain,4.0461,2.54608,"[93, 41]","[93, 41]",{},primary_action
+17,9,base,move,completed,base_action,-0.31,-0.31,"[28, 38]","[28, 37]",{},primary_action
+17,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 40]","[26, 40]","{""stone"": -1}",primary_action
+17,12,goal,rest,blocked,no_progress,-0.82,-0.12,"[31, 44]","[31, 44]",{},primary_action
+17,1,base,move,completed,base_action,-0.31,-0.31,"[96, 44]","[96, 45]",{},primary_action
+17,0,need,rest,progress,research_travel,0.08,-0.17,"[26, 40]","[26, 39]",{},primary_action
+17,3,need,rest,progress,research_travel,0.07,-0.18,"[34, 44]","[33, 44]",{},primary_action
+17,11,base,forage,success,energy_gain,4.4781,2.97811,"[62, 87]","[62, 87]",{},primary_action
+17,10,base,move,completed,base_action,-0.31,-0.31,"[97, 40]","[98, 40]",{},primary_action
+17,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+17,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 39]","[96, 39]","{""grain"": -1}",primary_action
+17,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[59, 87]","[59, 87]","{""fiber"": -1}",primary_action
+17,2,goal,rest,blocked,no_progress,-0.82,-0.12,"[61, 87]","[61, 87]",{},primary_action
+17,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 85]","[62, 85]","{""artifact:frame"": -1, ""wood"": -1}",primary_action
+17,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[98, 40]","[98, 40]","{""wood"": -1}",primary_action
+18,6,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[26, 40]","[26, 40]","{""grain"": -1}",primary_action
+18,3,need,rest,progress,research_travel,0.07,-0.18,"[33, 45]","[33, 44]",{},primary_action
+18,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 40]","[26, 40]","{""wood"": -1}",primary_action
+18,1,base,move,completed,base_action,-0.31,-0.31,"[96, 44]","[96, 45]",{},primary_action
+18,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+18,9,base,move,completed,base_action,-0.31,-0.31,"[28, 38]","[28, 37]",{},primary_action
+18,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[61, 85]","[61, 85]","{""fiber"": -1}",primary_action
+18,10,base,move,completed,base_action,-0.31,-0.31,"[97, 40]","[98, 40]",{},primary_action
+18,2,need,rest,progress,research_travel,0.105,-0.145,"[61, 87]","[62, 87]",{},primary_action
+18,7,need,rest,progress,research_travel,0.105,-0.145,"[99, 40]","[99, 41]",{},primary_action
+18,13,need,rest,success,experiment_success,1.03,-0.47,"[96, 40]","[96, 40]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+18,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+18,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 42]","[93, 42]","{""clay"": -1}",primary_action
+18,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[59, 87]","[59, 87]","{""wood"": -1}",primary_action
+18,12,base,move,completed,base_action,-0.31,-0.31,"[31, 45]","[30, 45]",{},primary_action
+19,1,base,move,completed,base_action,-0.31,-0.31,"[96, 44]","[96, 45]",{},primary_action
+19,14,base,forage,success,energy_gain,3.8705,2.37055,"[60, 85]","[60, 85]",{},primary_action
+19,10,base,move,completed,base_action,-0.31,-0.31,"[97, 40]","[98, 40]",{},primary_action
+19,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[99, 41]","[99, 41]","{""wood"": -1}",primary_action
+19,12,base,move,completed,base_action,-0.31,-0.31,"[30, 44]","[31, 44]",{},primary_action
+19,5,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[59, 86]","[59, 86]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+19,0,need,rest,progress,research_travel,0.08,-0.17,"[26, 40]","[26, 39]",{},primary_action
+19,2,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+19,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+19,6,need,rest,progress,research_travel,0.08,-0.17,"[26, 40]","[26, 39]",{},primary_action
+19,3,need,rest,progress,experiment_failure,-0.22,-0.47,"[33, 45]","[33, 45]","{""stone"": -1}",primary_action
+19,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""ore"": -1, ""stone"": -1}",primary_action
+19,8,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+19,9,base,signal,completed,base_action,-0.17,-0.17,"[28, 39]","[28, 39]",{},primary_action
+19,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 40]","[95, 40]","{""artifact:frame"": -1}",primary_action
+20,7,base,forage,success,energy_gain,4.5,3.35,"[99, 40]","[99, 40]",{},primary_action
+20,3,base,move,completed,base_action,-0.31,-0.31,"[34, 45]","[34, 46]",{},primary_action
+20,13,need,rest,progress,research_travel,0.105,-0.145,"[94, 40]","[95, 40]",{},primary_action
+20,9,base,forage,success,energy_gain,4.5,3.24982,"[28, 40]","[28, 40]",{},primary_action
+20,6,need,rest,progress,research_travel,0.08,-0.17,"[26, 41]","[25, 41]",{},primary_action
+20,2,base,signal,completed,base_action,-0.17,-0.17,"[61, 87]","[61, 87]",{},primary_action
+20,1,base,move,completed,base_action,-0.31,-0.31,"[96, 44]","[96, 45]",{},primary_action
+20,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 40]","[26, 40]","{""wood"": -1}",primary_action
+20,12,base,move,completed,base_action,-0.31,-0.31,"[31, 43]","[31, 42]",{},primary_action
+20,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+20,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""clay"": -1, ""fiber"": -1}",primary_action
+20,5,base,forage,success,energy_gain,3.6631,2.1631,"[59, 86]","[59, 86]",{},primary_action
+20,10,base,move,completed,base_action,-0.31,-0.31,"[97, 40]","[97, 41]",{},primary_action
+20,11,base,forage,success,energy_gain,2.6337,1.13372,"[60, 86]","[60, 86]",{},primary_action
+20,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 85]","[60, 85]","{""fiber"": -1, ""wood"": -1}",primary_action
+21,5,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[59, 87]","[59, 87]","{""charcoal"": 1, ""wood"": -1}",primary_action
+21,3,base,move,completed,base_action,-0.31,-0.31,"[33, 46]","[33, 45]",{},primary_action
+21,6,need,rest,progress,research_travel,0.08,-0.17,"[24, 42]","[24, 41]",{},primary_action
+21,12,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[30, 42]",{},primary_action
+21,0,base,move,completed,base_action,-0.31,-0.31,"[27, 40]","[26, 40]",{},primary_action
+21,1,base,forage,success,energy_gain,2.1528,0.65283,"[96, 44]","[96, 44]",{},primary_action
+21,11,base,move,completed,base_action,-0.31,-0.31,"[59, 86]","[59, 85]",{},primary_action
+21,2,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+21,14,need,rest,progress,research_gather,0.01,-0.24,"[59, 85]","[59, 85]","{""stone"": 1}",primary_action
+21,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+21,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[99, 40]","[99, 40]","{""wood"": -1}",primary_action
+21,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 40]","[94, 40]","{""fiber"": -1, ""grain"": -1}",primary_action
+21,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+21,10,base,move,completed,base_action,-0.31,-0.31,"[97, 41]","[96, 41]",{},primary_action
+21,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[29, 40]","[29, 40]","{""fiber"": -1, ""grain"": -1}",primary_action
+22,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+22,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+22,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[30, 40]","[30, 40]","{""grain"": -1}",primary_action
+22,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[94, 40]","[94, 40]","{""fiber"": -1, ""wood"": -1}",primary_action
+22,11,base,forage,success,energy_gain,4.3238,2.82381,"[59, 85]","[59, 85]",{},primary_action
+22,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[58, 87]","[58, 87]","{""charcoal"": -2}",primary_action
+22,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[58, 85]","[58, 85]","{""stone"": -1}",primary_action
+22,0,base,rest,completed,base_action,-0.03,-0.03,"[28, 40]","[28, 40]",{},primary_action
+22,3,base,move,completed,base_action,-0.31,-0.31,"[32, 45]","[32, 44]",{},primary_action
+22,8,goal,rest,blocked,no_progress,-0.82,-0.12,"[61, 87]","[61, 87]",{},primary_action
+22,7,need,rest,progress,research_travel,0.0975,-0.1525,"[99, 39]","[99, 38]",{},primary_action
+22,1,goal,rest,blocked,no_progress,-0.82,-0.12,"[96, 43]","[96, 43]",{},primary_action
+22,12,need,rest,progress,experiment_failure,-0.22,-0.47,"[31, 42]","[31, 42]","{""ore"": -1, ""stone"": -1}",primary_action
+22,6,base,forage,success,energy_gain,4.5,3.35,"[24, 42]","[24, 42]",{},primary_action
+22,2,base,forage,success,energy_gain,3.4288,1.92884,"[60, 89]","[60, 89]",{},primary_action
+23,11,base,move,completed,base_action,-0.31,-0.31,"[59, 86]","[58, 86]",{},primary_action
+23,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+23,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+23,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[57, 86]","[57, 86]","{""grain"": -1}",primary_action
+23,13,base,forage,success,energy_gain,4.5,3.35,"[93, 40]","[93, 40]",{},primary_action
+23,12,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[30, 42]",{},primary_action
+23,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+23,9,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[30, 41]","[30, 41]","{""fiber"": -1, ""herbs"": -1}",primary_action
+23,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[60, 89]","[60, 89]","{""fiber"": -1, ""grain"": -1}",primary_action
+23,3,base,share,completed,base_action,-0.17,-0.17,"[32, 43]","[32, 43]",{},primary_action
+23,6,need,rest,success,experiment_success,1.03,-0.47,"[26, 42]","[26, 42]","{""charcoal"": 1, ""wood"": -1}",primary_action
+23,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[99, 38]","[99, 38]","{""wood"": -1}",primary_action
+23,14,need,rest,success,experiment_success,1.03,-0.47,"[58, 85]","[58, 85]","{""charcoal"": 1, ""wood"": -1}",primary_action
+23,0,base,forage,success,energy_gain,3.5136,2.01358,"[29, 40]","[29, 40]",{},primary_action
+23,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+24,12,base,rest,completed,base_action,-0.03,-0.03,"[31, 42]","[31, 42]",{},primary_action
+24,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[57, 85]","[57, 85]","{""charcoal"": -1}",primary_action
+24,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+24,13,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[93, 40]","[93, 40]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+24,3,base,share,completed,base_action,-0.17,-0.17,"[32, 43]","[32, 43]",{},primary_action
+24,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""ore"": -2}",primary_action
+24,5,base,rest,completed,base_action,-0.03,-0.03,"[57, 85]","[57, 85]",{},primary_action
+24,6,goal,rest,blocked,no_progress,-0.82,-0.12,"[25, 42]","[25, 42]",{},primary_action
+24,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[30, 40]","[30, 40]","{""ore"": -1, ""wood"": -1}",primary_action
+24,7,need,rest,progress,research_travel,0.105,-0.145,"[98, 38]","[98, 37]",{},primary_action
+24,2,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 89]","[60, 89]","{""stone"": -1}",primary_action
+24,8,goal,rest,blocked,no_progress,-0.82,-0.12,"[61, 85]","[61, 85]",{},primary_action
+24,9,base,move,completed,base_action,-0.31,-0.31,"[30, 42]","[31, 42]",{},primary_action
+24,11,base,signal,completed,base_action,-0.17,-0.17,"[58, 87]","[58, 87]",{},primary_action
+24,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+25,0,base,move,completed,base_action,-0.31,-0.31,"[29, 40]","[29, 39]",{},primary_action
+25,11,base,forage,success,energy_gain,4.5,3.35,"[58, 87]","[58, 87]",{},primary_action
+25,9,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[30, 42]",{},primary_action
+25,4,base,rest,completed,base_action,-0.03,-0.03,"[96, 42]","[96, 42]",{},primary_action
+25,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 42]","[25, 42]","{""charcoal"": -1, ""wood"": -1}",primary_action
+25,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+25,8,base,forage,success,energy_gain,4.5,3.35,"[61, 84]","[61, 84]",{},primary_action
+25,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[92, 40]","[92, 40]","{""artifact:frame"": -1}",primary_action
+25,5,base,forage,success,energy_gain,2.7604,1.26043,"[57, 86]","[57, 86]",{},primary_action
+25,7,need,rest,progress,research_travel,0.105,-0.145,"[98, 36]","[98, 37]",{},primary_action
+25,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+25,3,base,share,completed,base_action,-0.17,-0.17,"[32, 43]","[32, 43]",{},primary_action
+25,2,base,move,completed,base_action,-0.31,-0.31,"[60, 89]","[59, 89]",{},primary_action
+25,12,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[30, 42]",{},primary_action
+25,14,base,share,completed,base_action,-2.17,-2.17,"[56, 85]","[56, 85]",{},primary_action
+26,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+26,8,base,forage,success,energy_gain,4.5,3.35,"[61, 85]","[61, 85]",{},primary_action
+26,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[24, 42]","[24, 42]","{""fiber"": -1, ""ore"": -1}",primary_action
+26,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+26,9,base,share,completed,base_action,-0.17,-0.17,"[29, 42]","[29, 42]",{},primary_action
+26,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[57, 87]",{},primary_action
+26,3,base,move,completed,base_action,-0.31,-0.31,"[32, 43]","[32, 44]",{},primary_action
+26,0,base,move,completed,base_action,-0.31,-0.31,"[29, 40]","[29, 41]",{},primary_action
+26,12,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[29, 42]","[29, 42]","{""grain"": -1}",primary_action
+26,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[92, 40]","[92, 40]","{""herbs"": -1}",primary_action
+26,14,base,move,completed,base_action,-0.31,-0.31,"[56, 85]","[57, 85]",{},primary_action
+26,2,base,forage,success,energy_gain,3.3792,1.87923,"[58, 88]","[58, 88]",{},primary_action
+26,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+26,5,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[57, 86]","[57, 86]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+26,7,need,rest,progress,research_travel,0.105,-0.145,"[98, 36]","[98, 37]",{},primary_action
+27,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[56, 85]","[56, 85]","{""artifact:frame"": -1, ""fiber"": -1}",primary_action
+27,0,base,share,completed,base_action,-0.17,-0.17,"[29, 41]","[29, 41]",{},primary_action
+27,3,base,move,completed,base_action,-0.31,-0.31,"[32, 43]","[32, 42]",{},primary_action
+27,7,need,rest,progress,research_travel,0.105,-0.145,"[98, 36]","[98, 37]",{},primary_action
+27,14,base,forage,success,energy_gain,2.6103,1.11032,"[56, 85]","[56, 85]",{},primary_action
+27,9,base,forage,success,energy_gain,2.6368,1.13684,"[28, 42]","[28, 42]",{},primary_action
+27,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+27,11,base,forage,success,energy_gain,4.5,3.35,"[57, 87]","[57, 87]",{},primary_action
+27,6,need,rest,progress,research_travel,0.08,-0.17,"[24, 42]","[24, 41]",{},primary_action
+27,8,base,move,completed,base_action,-0.31,-0.31,"[61, 86]","[61, 87]",{},primary_action
+27,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+27,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+27,2,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[57, 87]","[57, 87]","{""grain"": -1}",primary_action
+27,12,base,forage,success,energy_gain,2.624,1.12399,"[30, 42]","[30, 42]",{},primary_action
+27,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[92, 41]","[92, 41]","{""wood"": -1}",primary_action
+28,3,base,forage,success,energy_gain,2.682,1.18197,"[32, 41]","[32, 41]",{},primary_action
+28,11,base,move,completed,base_action,-0.31,-0.31,"[57, 87]","[57, 88]",{},primary_action
+28,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+28,10,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[96, 42]","[96, 42]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+28,0,base,share,completed,base_action,-0.17,-0.17,"[29, 42]","[29, 42]",{},primary_action
+28,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[92, 41]","[92, 41]","{""fiber"": -1, ""water"": -1}",primary_action
+28,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[56, 85]","[56, 85]","{""grain"": -1}",primary_action
+28,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+28,12,base,forage,success,energy_gain,2.6378,1.13779,"[31, 42]","[31, 42]",{},primary_action
+28,7,goal,rest,blocked,no_progress,-0.82,-0.12,"[98, 36]","[98, 36]",{},primary_action
+28,2,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[57, 85]",{},primary_action
+28,14,base,move,completed,base_action,-0.31,-0.31,"[56, 85]","[57, 85]",{},primary_action
+28,9,base,move,completed,base_action,-0.31,-0.31,"[27, 42]","[26, 42]",{},primary_action
+28,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+28,6,need,rest,progress,research_gather,0.01,-0.24,"[23, 42]","[23, 42]","{""stone"": 1}",primary_action
+29,9,base,forage,success,energy_gain,2.9449,1.4449,"[26, 41]","[26, 41]",{},primary_action
+29,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[97, 36]","[97, 36]","{""clay"": -1, ""wood"": -1}",primary_action
+29,11,base,forage,success,energy_gain,2.4663,0.96627,"[58, 87]","[58, 87]",{},primary_action
+29,0,base,move,completed,base_action,-0.91,-0.31,"[28, 42]","[28, 43]",{},primary_action
+29,1,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""charcoal"": -1, ""wood"": -1}",primary_action
+29,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[23, 42]","[23, 42]","{""stone"": -1}",primary_action
+29,2,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[57, 86]","[57, 86]","{""charcoal"": 1, ""wood"": -1}",primary_action
+29,3,base,share,completed,base_action,-0.17,-0.17,"[32, 41]","[32, 41]",{},primary_action
+29,12,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[31, 43]",{},primary_action
+29,10,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[96, 42]","[96, 42]",{},primary_action
+29,14,base,share,completed,base_action,-2.17,-2.17,"[56, 85]","[56, 85]",{},primary_action
+29,4,base,share,completed,base_action,-0.17,-0.17,"[95, 41]","[95, 41]",{},primary_action
+29,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[56, 85]","[56, 85]","{""clay"": -1}",primary_action
+29,13,base,forage,success,energy_gain,3.0639,1.56387,"[92, 42]","[92, 42]",{},primary_action
+29,8,base,move,completed,base_action,-0.31,-0.31,"[60, 86]","[61, 86]",{},primary_action
+30,6,base,forage,success,energy_gain,4.5,3.35,"[23, 42]","[23, 42]",{},primary_action
+30,3,base,share,completed,base_action,-0.17,-0.17,"[31, 41]","[31, 41]",{},primary_action
+30,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 42]","[93, 42]","{""water"": -1}",primary_action
+30,9,base,move,completed,base_action,-0.31,-0.31,"[26, 41]","[26, 40]",{},primary_action
+30,0,base,forage,success,energy_gain,2.6591,1.15911,"[27, 43]","[27, 43]",{},primary_action
+30,2,base,share,completed,base_action,-2.17,-2.17,"[56, 85]","[56, 85]",{},primary_action
+30,11,base,rest,completed,base_action,-0.03,-0.03,"[58, 87]","[58, 87]",{},primary_action
+30,12,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[31, 43]",{},primary_action
+30,14,base,forage,completed,base_action,-0.0611,-0.06105,"[56, 85]","[56, 85]",{},primary_action
+30,8,base,move,completed,base_action,-0.31,-0.31,"[60, 86]","[60, 85]",{},primary_action
+30,4,base,forage,success,energy_gain,3.1214,1.62136,"[94, 41]","[94, 41]",{},primary_action
+30,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 36]","[96, 36]","{""fiber"": -1}",primary_action
+30,1,goal,rest,blocked,no_progress,-0.82,-0.12,"[96, 42]","[96, 42]",{},primary_action
+30,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[56, 85]","[56, 85]","{""herbs"": -1}",primary_action
+30,10,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""charcoal"": -1, ""fiber"": -1}",primary_action
+31,12,base,signal,completed,base_action,-0.17,-0.17,"[31, 42]","[31, 42]",{},primary_action
+31,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+31,2,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[56, 86]",{},primary_action
+31,4,base,forage,success,energy_gain,3.1913,1.69127,"[94, 42]","[94, 42]",{},primary_action
+31,6,need,rest,progress,research_travel,0.105,-0.145,"[23, 42]","[23, 41]",{},primary_action
+31,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""wood"": -1}",primary_action
+31,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 37]","[96, 37]","{""water"": -1}",primary_action
+31,10,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""grain"": -1}",primary_action
+31,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+31,0,base,move,completed,base_action,-0.31,-0.31,"[26, 43]","[25, 43]",{},primary_action
+31,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[58, 86]",{},primary_action
+31,14,base,forage,success,energy_gain,2.7797,1.27974,"[57, 84]","[57, 84]",{},primary_action
+31,3,base,share,completed,base_action,-0.17,-0.17,"[31, 41]","[31, 41]",{},primary_action
+31,8,base,move,completed,base_action,-0.31,-0.31,"[59, 85]","[58, 85]",{},primary_action
+31,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[57, 84]","[57, 84]","{""water"": -1}",primary_action
+32,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+32,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[23, 42]","[23, 42]","{""fiber"": -1, ""wood"": -1}",primary_action
+32,2,base,move,completed,base_action,-0.31,-0.31,"[57, 87]","[57, 88]",{},primary_action
+32,14,base,move,completed,base_action,-0.31,-0.31,"[57, 84]","[57, 85]",{},primary_action
+32,3,base,move,completed,base_action,-0.91,-0.31,"[31, 42]","[31, 43]",{},primary_action
+32,12,base,move,completed,base_action,-0.31,-0.31,"[31, 42]","[31, 43]",{},primary_action
+32,13,base,forage,success,energy_gain,4.5,3.35,"[93, 42]","[93, 42]",{},primary_action
+32,10,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""grain"": -1}",primary_action
+32,1,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+32,8,goal,rest,blocked,no_progress,-0.82,-0.12,"[58, 84]","[58, 84]",{},primary_action
+32,11,base,forage,success,energy_gain,4.2287,2.72873,"[58, 86]","[58, 86]",{},primary_action
+32,7,base,forage,success,energy_gain,4.2011,2.7011,"[96, 38]","[96, 38]",{},primary_action
+32,5,need,rest,progress,research_gather,0.01,-0.24,"[57, 84]","[57, 84]","{""stone"": 1}",primary_action
+32,0,base,share,completed,base_action,-0.17,-0.17,"[24, 42]","[24, 42]",{},primary_action
+32,4,base,forage,success,energy_gain,2.4453,0.94527,"[95, 42]","[95, 42]",{},primary_action
+33,7,need,rest,success,experiment_success,1.03,-0.47,"[96, 39]","[96, 39]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+33,11,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[58, 87]","[58, 87]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+33,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 43]","[93, 43]","{""grain"": -1}",primary_action
+33,8,base,move,completed,base_action,-0.31,-0.31,"[58, 84]","[58, 83]",{},primary_action
+33,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+33,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+33,0,base,move,completed,base_action,-0.91,-0.31,"[24, 42]","[24, 41]",{},primary_action
+33,2,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[58, 88]",{},primary_action
+33,12,base,move,completed,base_action,-0.31,-0.31,"[30, 43]","[30, 44]",{},primary_action
+33,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+33,6,need,rest,progress,research_gather,0.01,-0.24,"[24, 41]","[24, 41]","{""stone"": 1}",primary_action
+33,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[57, 84]","[57, 84]","{""stone"": -1}",primary_action
+33,1,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 41]",{},primary_action
+33,3,base,share,completed,base_action,-0.77,-0.17,"[31, 42]","[31, 42]",{},primary_action
+33,14,base,move,completed,base_action,-0.31,-0.31,"[57, 84]","[57, 85]",{},primary_action
+34,3,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+34,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[24, 41]","[24, 41]","{""clay"": -1, ""stone"": -1}",primary_action
+34,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+34,11,base,rest,completed,base_action,-0.03,-0.03,"[58, 87]","[58, 87]",{},primary_action
+34,12,base,forage,success,energy_gain,2.7786,1.27864,"[30, 44]","[30, 44]",{},primary_action
+34,10,base,forage,success,energy_gain,2.8414,1.34145,"[96, 40]","[96, 40]",{},primary_action
+34,0,base,forage,success,energy_gain,4.5,3.35,"[24, 41]","[24, 41]",{},primary_action
+34,8,base,forage,success,energy_gain,4.5,3.35,"[58, 85]","[58, 85]",{},primary_action
+34,2,base,signal,completed,base_action,-0.17,-0.17,"[59, 87]","[59, 87]",{},primary_action
+34,5,base,move,completed,base_action,-0.31,-0.31,"[57, 84]","[57, 83]",{},primary_action
+34,7,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 39]","[96, 39]","{""artifact:frame"": -1, ""wood"": -1}",primary_action
+34,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+34,14,base,move,completed,base_action,-0.31,-0.31,"[57, 84]","[57, 85]",{},primary_action
+34,13,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[93, 43]","[93, 43]","{""charcoal"": 1, ""wood"": -1}",primary_action
+34,1,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+35,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+35,6,need,rest,progress,research_gather,0.01,-0.24,"[24, 43]","[24, 43]","{""stone"": 1}",primary_action
+35,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[92, 43]","[92, 43]","{""charcoal"": -1}",primary_action
+35,3,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+35,8,base,move,completed,base_action,-0.31,-0.31,"[58, 86]","[57, 86]",{},primary_action
+35,1,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+35,5,base,move,completed,base_action,-0.31,-0.31,"[57, 84]","[57, 85]",{},primary_action
+35,12,base,forage,success,energy_gain,2.6131,1.11315,"[30, 43]","[30, 43]",{},primary_action
+35,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+35,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+35,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[96, 39]",{},primary_action
+35,14,base,move,completed,base_action,-0.31,-0.31,"[56, 85]","[56, 84]",{},primary_action
+35,2,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+35,0,base,forage,success,energy_gain,2.7586,1.25858,"[25, 42]","[25, 42]",{},primary_action
+35,10,base,forage,success,energy_gain,4.5,3.35,"[96, 41]","[96, 41]",{},primary_action
+36,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 43]","[25, 43]","{""stone"": -1, ""wood"": -1}",primary_action
+36,12,base,move,completed,base_action,-0.31,-0.31,"[30, 42]","[30, 43]",{},primary_action
+36,11,base,signal,completed,base_action,-0.17,-0.17,"[58, 87]","[58, 87]",{},primary_action
+36,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+36,0,need,rest,progress,experiment_failure,-0.22,-0.47,"[26, 42]","[26, 42]","{""ore"": -2}",primary_action
+36,4,base,signal,completed,base_action,-0.17,-0.17,"[96, 42]","[96, 42]",{},primary_action
+36,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""fiber"": -1, ""grain"": -1}",primary_action
+36,14,base,forage,success,energy_gain,2.9391,1.43908,"[55, 85]","[55, 85]",{},primary_action
+36,10,base,forage,success,energy_gain,3.0987,1.59867,"[96, 41]","[96, 41]",{},primary_action
+36,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[96, 39]",{},primary_action
+36,5,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[57, 85]",{},primary_action
+36,3,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+36,2,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+36,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[92, 43]","[92, 43]","{""wood"": -1}",primary_action
+36,8,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[56, 86]",{},primary_action
+37,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[95, 41]",{},primary_action
+37,8,base,move,completed,base_action,-0.31,-0.31,"[57, 87]","[57, 88]",{},primary_action
+37,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 43]","[25, 43]","{""fiber"": -1}",primary_action
+37,12,base,move,completed,base_action,-0.31,-0.31,"[30, 42]","[30, 41]",{},primary_action
+37,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[92, 43]","[92, 43]","{""fiber"": -1, ""grain"": -1}",primary_action
+37,10,base,forage,success,energy_gain,2.6509,1.15086,"[96, 42]","[96, 42]",{},primary_action
+37,5,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[57, 85]",{},primary_action
+37,2,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+37,14,base,move,completed,base_action,-0.31,-0.31,"[55, 85]","[54, 85]",{},primary_action
+37,9,base,move,completed,base_action,-0.31,-0.31,"[28, 40]","[27, 40]",{},primary_action
+37,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[96, 39]",{},primary_action
+37,0,base,move,completed,base_action,-0.31,-0.31,"[27, 42]","[26, 42]",{},primary_action
+37,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+37,4,goal,rest,blocked,no_progress,-0.82,-0.12,"[96, 42]","[96, 42]",{},primary_action
+38,12,base,move,completed,base_action,-0.31,-0.31,"[30, 42]","[30, 41]",{},primary_action
+38,8,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+38,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+38,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[97, 42]",{},primary_action
+38,14,base,rest,completed,base_action,-0.03,-0.03,"[55, 85]","[55, 85]",{},primary_action
+38,5,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[57, 85]",{},primary_action
+38,9,base,rest,completed,base_action,-0.03,-0.03,"[28, 40]","[28, 40]",{},primary_action
+38,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[95, 41]",{},primary_action
+38,2,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 87]","[60, 87]","{""charcoal"": -1, ""wood"": -1}",primary_action
+38,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[96, 39]",{},primary_action
+38,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[92, 42]","[92, 42]","{""grain"": -1, ""wood"": -1}",primary_action
+38,0,base,move,completed,base_action,-0.31,-0.31,"[27, 42]","[26, 42]",{},primary_action
+38,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[97, 42]",{},primary_action
+38,6,base,forage,success,energy_gain,3.2513,1.75131,"[25, 43]","[25, 43]",{},primary_action
+39,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 86]",{},primary_action
+39,5,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[57, 85]",{},primary_action
+39,14,base,forage,success,energy_gain,3.8436,2.34357,"[56, 86]","[56, 86]",{},primary_action
+39,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[96, 39]",{},primary_action
+39,12,base,move,completed,base_action,-0.31,-0.31,"[30, 42]","[30, 41]",{},primary_action
+39,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[95, 41]",{},primary_action
+39,9,base,move,completed,base_action,-0.91,-0.31,"[29, 40]","[29, 39]",{},primary_action
+39,2,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+39,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+39,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 43]","[25, 43]","{""fiber"": -1, ""ore"": -1}",primary_action
+39,0,base,share,completed,base_action,-0.17,-0.17,"[27, 42]","[27, 42]",{},primary_action
+39,13,base,forage,success,energy_gain,4.5,3.17551,"[91, 42]","[91, 42]",{},primary_action
+39,10,base,move,completed,base_action,-0.31,-0.31,"[97, 43]","[97, 42]",{},primary_action
+39,4,base,forage,success,energy_gain,2.8288,1.3288,"[97, 42]","[97, 42]",{},primary_action
+40,14,base,move,completed,base_action,-0.31,-0.31,"[57, 87]","[57, 88]",{},primary_action
+40,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+40,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[91, 42]","[91, 42]","{""artifact:frame"": -1}",primary_action
+40,4,base,move,completed,base_action,-0.31,-0.31,"[97, 43]","[96, 43]",{},primary_action
+40,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 86]",{},primary_action
+40,2,base,signal,completed,base_action,-0.17,-0.17,"[60, 87]","[60, 87]",{},primary_action
+40,12,base,forage,success,energy_gain,2.9883,1.4883,"[29, 41]","[29, 41]",{},primary_action
+40,10,base,move,completed,base_action,-0.31,-0.31,"[97, 43]","[96, 43]",{},primary_action
+40,0,base,move,completed,base_action,-0.31,-0.31,"[28, 42]","[28, 43]",{},primary_action
+40,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[96, 39]",{},primary_action
+40,6,base,move,completed,base_action,-0.31,-0.31,"[25, 43]","[24, 43]",{},primary_action
+40,5,base,forage,success,energy_gain,1.9032,0.40319,"[57, 86]","[57, 86]",{},primary_action
+40,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+40,9,base,forage,success,energy_gain,1.9779,0.47786,"[29, 40]","[29, 40]",{},primary_action
+41,12,base,forage,success,energy_gain,2.8462,1.34619,"[28, 41]","[28, 41]",{},primary_action
+41,5,base,move,completed,base_action,-0.91,-0.31,"[57, 86]","[57, 85]",{},primary_action
+41,11,base,forage,success,energy_gain,1.7788,0.27884,"[58, 87]","[58, 87]",{},primary_action
+41,2,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+41,0,base,share,completed,base_action,-0.17,-0.17,"[28, 42]","[28, 42]",{},primary_action
+41,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+41,4,base,forage,success,energy_gain,2.8459,1.34588,"[96, 43]","[96, 43]",{},primary_action
+41,13,need,rest,progress,research_gather,0.01,-0.24,"[91, 41]","[91, 41]","{""stone"": 1}",primary_action
+41,14,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+41,7,base,move,completed,base_action,-0.31,-0.31,"[96, 38]","[95, 38]",{},primary_action
+41,6,base,forage,success,energy_gain,4.5,3.35,"[24, 43]","[24, 43]",{},primary_action
+41,10,base,forage,success,energy_gain,2.8756,1.37557,"[95, 43]","[95, 43]",{},primary_action
+41,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[95, 41]",{},primary_action
+41,9,base,forage,success,energy_gain,3.0618,1.56177,"[30, 40]","[30, 40]",{},primary_action
+42,1,base,rest,completed,base_action,-0.03,-0.03,"[95, 42]","[95, 42]",{},primary_action
+42,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[24, 43]","[24, 43]","{""fiber"": -1}",primary_action
+42,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+42,14,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+42,12,base,move,completed,base_action,-0.31,-0.31,"[28, 41]","[29, 41]",{},primary_action
+42,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[91, 41]","[91, 41]","{""grain"": -1, ""ore"": -1}",primary_action
+42,9,base,forage,success,energy_gain,2.9604,1.46043,"[30, 41]","[30, 41]",{},primary_action
+42,5,base,move,completed,base_action,-0.91,-0.31,"[57, 86]","[57, 85]",{},primary_action
+42,7,base,forage,success,energy_gain,2.9999,1.49993,"[95, 38]","[95, 38]",{},primary_action
+42,11,base,move,completed,base_action,-0.31,-0.31,"[58, 87]","[59, 87]",{},primary_action
+42,2,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+42,10,base,move,completed,base_action,-0.31,-0.31,"[95, 43]","[94, 43]",{},primary_action
+42,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+42,0,base,forage,success,energy_gain,2.9432,1.44323,"[29, 42]","[29, 42]",{},primary_action
+43,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+43,11,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+43,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[91, 42]","[91, 42]","{""ore"": -1, ""stone"": -1}",primary_action
+43,0,base,move,completed,base_action,-0.31,-0.31,"[30, 42]","[31, 42]",{},primary_action
+43,12,base,move,completed,base_action,-0.31,-0.31,"[29, 42]","[29, 43]",{},primary_action
+43,5,base,move,completed,base_action,-0.91,-0.31,"[57, 86]","[57, 85]",{},primary_action
+43,14,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+43,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+43,10,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+43,7,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[95, 39]","[95, 39]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+43,8,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+43,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[24, 43]","[24, 43]","{""clay"": -1}",primary_action
+43,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 43]",{},primary_action
+43,9,base,forage,success,energy_gain,1.3085,0.40849,"[30, 42]","[30, 42]",{},primary_action
+44,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 87]","[60, 87]","{""ore"": -1, ""stone"": -1}",primary_action
+44,13,base,move,completed,base_action,-0.31,-0.31,"[92, 42]","[92, 43]",{},primary_action
+44,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[60, 87]","[60, 87]","{""clay"": -1}",primary_action
+44,2,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+44,0,base,rest,completed,base_action,-0.03,-0.03,"[31, 42]","[31, 42]",{},primary_action
+44,11,base,forage,success,energy_gain,2.5781,1.07808,"[60, 87]","[60, 87]",{},primary_action
+44,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 39]","[94, 39]","{""artifact:frame"": -1}",primary_action
+44,6,need,rest,success,experiment_success,1.03,-0.47,"[24, 43]","[24, 43]","{""ceramic"": 1, ""clay"": -1}",primary_action
+44,5,base,forage,success,energy_gain,4.5,3.35,"[57, 85]","[57, 85]",{},primary_action
+44,12,base,move,completed,base_action,-0.31,-0.31,"[29, 42]","[29, 43]",{},primary_action
+44,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+44,1,base,forage,success,energy_gain,1.552,0.05197,"[96, 42]","[96, 42]",{},primary_action
+44,10,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+44,9,base,forage,success,energy_gain,1.2977,0.39775,"[31, 42]","[31, 42]",{},primary_action
+45,10,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+45,5,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[57, 85]",{},primary_action
+45,0,base,share,completed,base_action,-0.77,-0.17,"[31, 42]","[31, 42]",{},primary_action
+45,13,base,move,completed,base_action,-0.31,-0.31,"[92, 42]","[92, 43]",{},primary_action
+45,2,base,forage,success,energy_gain,2.6441,1.14406,"[61, 85]","[61, 85]",{},primary_action
+45,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+45,14,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+45,9,base,share,completed,base_action,-0.77,-0.17,"[31, 42]","[31, 42]",{},primary_action
+45,1,base,rest,completed,base_action,-0.03,-0.03,"[96, 42]","[96, 42]",{},primary_action
+45,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+45,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+45,12,base,move,completed,base_action,-0.31,-0.31,"[29, 42]","[29, 43]",{},primary_action
+45,7,base,forage,success,energy_gain,4.5,3.31398,"[94, 39]","[94, 39]",{},primary_action
+45,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[24, 43]","[24, 43]","{""ceramic"": -1, ""fiber"": -1}",primary_action
+46,0,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+46,9,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+46,6,base,forage,success,energy_gain,2.8479,1.34786,"[24, 43]","[24, 43]",{},primary_action
+46,8,base,forage,success,energy_gain,2.6266,1.12661,"[61, 87]","[61, 87]",{},primary_action
+46,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+46,12,base,rest,completed,base_action,-0.03,-0.03,"[29, 42]","[29, 42]",{},primary_action
+46,14,base,forage,completed,base_action,-0.17,-0.17,"[61, 87]","[61, 87]",{},primary_action
+46,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 85]","[61, 85]",{},primary_action
+46,1,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+46,7,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[94, 40]","[94, 40]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+46,11,base,forage,completed,base_action,-0.17,-0.17,"[61, 87]","[61, 87]",{},primary_action
+46,5,base,move,completed,base_action,-0.31,-0.31,"[57, 86]","[56, 86]",{},primary_action
+46,13,base,move,completed,base_action,-0.31,-0.31,"[92, 42]","[92, 43]",{},primary_action
+46,10,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 43]",{},primary_action
+47,6,need,rest,progress,research_travel,0.08,-0.17,"[24, 43]","[24, 42]",{},primary_action
+47,12,base,move,completed,base_action,-0.91,-0.31,"[30, 42]","[30, 43]",{},primary_action
+47,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+47,0,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+47,14,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 88]",{},primary_action
+47,1,base,forage,success,energy_gain,3.123,1.623,"[95, 41]","[95, 41]",{},primary_action
+47,7,base,move,completed,base_action,-0.31,-0.31,"[94, 41]","[94, 40]",{},primary_action
+47,9,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+47,10,base,share,completed,base_action,-2.17,-2.17,"[94, 42]","[94, 42]",{},primary_action
+47,5,base,rest,completed,base_action,-0.03,-0.03,"[57, 87]","[57, 87]",{},primary_action
+47,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[62, 87]",{},primary_action
+47,2,base,signal,completed,base_action,-0.17,-0.17,"[61, 86]","[61, 86]",{},primary_action
+47,13,base,move,completed,base_action,-0.31,-0.31,"[92, 42]","[91, 42]",{},primary_action
+47,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[96, 41]",{},primary_action
+48,7,base,rest,completed,base_action,-0.03,-0.03,"[94, 41]","[94, 41]",{},primary_action
+48,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+48,9,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+48,1,base,move,completed,base_action,-0.31,-0.31,"[95, 41]","[95, 40]",{},primary_action
+48,2,base,move,completed,base_action,-0.31,-0.31,"[60, 86]","[61, 86]",{},primary_action
+48,14,base,forage,success,energy_gain,4.5,3.35,"[61, 89]","[61, 89]",{},primary_action
+48,5,base,rest,completed,base_action,-0.03,-0.03,"[56, 86]","[56, 86]",{},primary_action
+48,0,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+48,6,need,rest,progress,research_gather,0.01,-0.24,"[25, 41]","[25, 41]","{""stone"": 1}",primary_action
+48,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+48,12,base,move,completed,base_action,-0.91,-0.31,"[30, 42]","[30, 43]",{},primary_action
+48,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+48,8,base,forage,success,energy_gain,2.4003,0.90026,"[62, 87]","[62, 87]",{},primary_action
+48,13,base,move,completed,base_action,-0.31,-0.31,"[92, 42]","[92, 43]",{},primary_action
+49,13,base,move,completed,base_action,-0.91,-0.31,"[92, 42]","[92, 43]",{},primary_action
+49,9,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+49,1,base,rest,completed,base_action,-0.03,-0.03,"[95, 41]","[95, 41]",{},primary_action
+49,12,base,rest,completed,base_action,-0.63,-0.03,"[30, 42]","[30, 42]",{},primary_action
+49,7,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[94, 42]","[94, 42]",{},primary_action
+49,5,base,rest,completed,base_action,-0.03,-0.03,"[56, 86]","[56, 86]",{},primary_action
+49,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 41]","[25, 41]","{""clay"": -1, ""stone"": -1}",primary_action
+49,8,base,move,completed,base_action,-0.31,-0.31,"[62, 87]","[61, 87]",{},primary_action
+49,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+49,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+49,14,base,forage,success,energy_gain,2.7725,1.27245,"[61, 89]","[61, 89]",{},primary_action
+49,2,base,rest,completed,base_action,-0.03,-0.03,"[60, 86]","[60, 86]",{},primary_action
+49,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+50,8,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+50,13,base,forage,success,energy_gain,3.0121,1.51211,"[91, 43]","[91, 43]",{},primary_action
+50,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+50,12,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+50,9,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+50,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+50,2,base,move,completed,base_action,-0.31,-0.31,"[60, 86]","[61, 86]",{},primary_action
+50,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+50,5,base,move,completed,base_action,-0.31,-0.31,"[56, 86]","[56, 87]",{},primary_action
+50,6,base,forage,success,energy_gain,4.5,3.35,"[25, 41]","[25, 41]",{},primary_action
+50,11,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[61, 87]","[61, 87]","{""artifact:frame"": -2}",primary_action
+50,7,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+50,14,base,forage,success,energy_gain,2.9855,1.48547,"[61, 88]","[61, 88]",{},primary_action
+51,8,base,move,completed,base_action,-0.31,-0.31,"[61, 85]","[61, 86]",{},primary_action
+51,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+51,4,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+51,9,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+51,13,base,move,completed,base_action,-0.31,-0.31,"[91, 43]","[90, 43]",{},primary_action
+51,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 42]","[95, 42]","{""charcoal"": -1, ""clay"": -1}",primary_action
+51,12,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+51,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+51,1,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+51,5,base,forage,success,energy_gain,1.0688,0.16884,"[56, 86]","[56, 86]",{},primary_action
+51,14,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[61, 86]",{},primary_action
+51,6,base,share,completed,base_action,-0.17,-0.17,"[25, 41]","[25, 41]",{},primary_action
+51,11,base,signal,completed,base_action,-0.17,-0.17,"[61, 87]","[61, 87]",{},primary_action
+52,12,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+52,8,base,forage,success,energy_gain,4.5,3.35,"[61, 86]","[61, 86]",{},primary_action
+52,11,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[61, 87]","[61, 87]","{""cord"": -1}",primary_action
+52,5,base,move,completed,base_action,-0.91,-0.31,"[57, 86]","[57, 85]",{},primary_action
+52,1,base,rest,completed,base_action,-0.03,-0.03,"[95, 42]","[95, 42]",{},primary_action
+52,13,base,forage,success,energy_gain,3.2386,1.73864,"[90, 42]","[90, 42]",{},primary_action
+52,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""ore"": -2}",primary_action
+52,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 42]","[25, 42]","{""clay"": -1, ""fiber"": -1}",primary_action
+52,7,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+52,14,base,forage,success,energy_gain,2.1099,0.60989,"[61, 86]","[61, 86]",{},primary_action
+52,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+52,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+53,14,base,move,completed,base_action,-0.31,-0.31,"[61, 86]","[62, 86]",{},primary_action
+53,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+53,1,base,rest,completed,base_action,-0.03,-0.03,"[96, 42]","[96, 42]",{},primary_action
+53,8,base,move,completed,base_action,-0.31,-0.31,"[61, 86]","[62, 86]",{},primary_action
+53,11,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[60, 87]",{},primary_action
+53,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 42]","[96, 42]","{""fiber"": -1, ""grain"": -1}",primary_action
+53,13,base,move,completed,base_action,-0.31,-0.31,"[91, 42]","[91, 41]",{},primary_action
+53,5,base,forage,success,energy_gain,1.9244,1.02442,"[57, 85]","[57, 85]",{},primary_action
+53,12,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+53,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+53,4,base,forage,success,energy_gain,1.5855,0.0855,"[96, 42]","[96, 42]",{},primary_action
+53,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 42]","[25, 42]","{""fiber"": -1}",primary_action
+54,8,base,forage,success,energy_gain,2.9476,1.44756,"[62, 86]","[62, 86]",{},primary_action
+54,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+54,4,base,signal,completed,base_action,-0.17,-0.17,"[96, 42]","[96, 42]",{},primary_action
+54,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 42]","[25, 42]","{""stone"": -1}",primary_action
+54,13,base,move,completed,base_action,-0.31,-0.31,"[91, 42]","[90, 42]",{},primary_action
+54,5,base,move,completed,base_action,-0.91,-0.31,"[57, 85]","[58, 85]",{},primary_action
+54,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[95, 43]",{},primary_action
+54,11,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[60, 87]","[60, 87]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+54,1,base,rest,completed,base_action,-0.03,-0.03,"[96, 42]","[96, 42]",{},primary_action
+54,14,base,forage,completed,base_action,-0.17,-0.17,"[62, 86]","[62, 86]",{},primary_action
+54,7,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+54,12,base,rest,completed,base_action,-0.63,-0.03,"[31, 42]","[31, 42]",{},primary_action
+55,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""herbs"": -1}",primary_action
+55,11,base,move,completed,base_action,-0.31,-0.31,"[60, 87]","[60, 88]",{},primary_action
+55,14,base,move,completed,base_action,-0.31,-0.31,"[62, 86]","[63, 86]",{},primary_action
+55,13,base,move,completed,base_action,-0.31,-0.31,"[91, 42]","[91, 41]",{},primary_action
+55,4,base,move,completed,base_action,-0.31,-0.31,"[97, 42]","[98, 42]",{},primary_action
+55,2,base,rest,completed,base_action,-0.03,-0.03,"[61, 87]","[61, 87]",{},primary_action
+55,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[94, 42]",{},primary_action
+55,8,base,move,completed,base_action,-0.31,-0.31,"[62, 86]","[63, 86]",{},primary_action
+55,1,base,rest,completed,base_action,-0.03,-0.03,"[97, 42]","[97, 42]",{},primary_action
+55,6,need,rest,progress,experiment_failure,-0.22,-0.47,"[25, 42]","[25, 42]","{""clay"": -1}",primary_action
+55,5,base,forage,success,energy_gain,3.2267,1.72667,"[58, 85]","[58, 85]",{},primary_action
+56,11,base,forage,success,energy_gain,4.5,3.28358,"[60, 88]","[60, 88]",{},primary_action
+56,5,base,move,completed,base_action,-0.31,-0.31,"[58, 85]","[58, 84]",{},primary_action
+56,13,base,move,completed,base_action,-0.31,-0.31,"[91, 42]","[91, 41]",{},primary_action
+56,8,base,forage,success,energy_gain,3.0571,1.55714,"[63, 86]","[63, 86]",{},primary_action
+56,2,base,move,completed,base_action,-0.31,-0.31,"[61, 87]","[60, 87]",{},primary_action
+56,10,base,move,completed,base_action,-0.31,-0.31,"[95, 42]","[96, 42]",{},primary_action
+56,7,base,signal,completed,base_action,-0.17,-0.17,"[93, 42]","[93, 42]",{},primary_action
+56,14,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[63, 86]","[63, 86]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+56,4,base,forage,success,energy_gain,3.9417,2.44169,"[98, 42]","[98, 42]",{},primary_action
+56,6,need,rest,progress,research_travel,0.08,-0.17,"[25, 42]","[24, 42]",{},primary_action
+56,1,base,rest,completed,base_action,-0.03,-0.03,"[97, 42]","[97, 42]",{},primary_action
+57,6,need,rest,progress,research_travel,0.08,-0.17,"[25, 42]","[24, 42]",{},primary_action
+57,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[63, 86]","[63, 86]","{""clay"": -1, ""cord"": -1}",primary_action
+57,7,base,forage,success,energy_gain,2.2242,0.72417,"[93, 42]","[93, 42]",{},primary_action
+57,11,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 88]","[60, 88]","{""ore"": -2}",primary_action
+57,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[95, 42]",{},primary_action
+57,5,base,forage,success,energy_gain,3.2091,1.7091,"[58, 84]","[58, 84]",{},primary_action
+57,2,base,move,completed,base_action,-0.91,-0.31,"[60, 87]","[59, 87]",{},primary_action
+57,13,base,rest,completed,base_action,-0.03,-0.03,"[91, 42]","[91, 42]",{},primary_action
+57,14,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[63, 86]","[63, 86]","{""charcoal"": 1, ""wood"": -1}",primary_action
+57,4,base,move,completed,base_action,-0.31,-0.31,"[98, 42]","[99, 42]",{},primary_action
+57,1,base,forage,success,energy_gain,1.8328,0.33284,"[97, 42]","[97, 42]",{},primary_action
+58,6,base,move,completed,base_action,-0.31,-0.31,"[25, 42]","[26, 42]",{},primary_action
+58,7,base,share,completed,base_action,-2.17,-2.17,"[93, 42]","[93, 42]",{},primary_action
+58,5,base,signal,completed,base_action,-0.17,-0.17,"[58, 84]","[58, 84]",{},primary_action
+58,1,base,forage,success,energy_gain,3.2893,1.78931,"[97, 41]","[97, 41]",{},primary_action
+58,14,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[63, 86]","[63, 86]","{""artifact:frame"": -2}",primary_action
+58,8,base,share,completed,base_action,-2.17,-2.17,"[63, 86]","[63, 86]",{},primary_action
+58,11,base,move,completed,base_action,-0.31,-0.31,"[60, 88]","[59, 88]",{},primary_action
+58,2,base,forage,success,energy_gain,3.532,2.03197,"[59, 87]","[59, 87]",{},primary_action
+58,13,base,forage,success,energy_gain,2.2279,0.7279,"[92, 42]","[92, 42]",{},primary_action
+58,4,base,move,completed,base_action,-0.31,-0.31,"[98, 42]","[97, 42]",{},primary_action
+58,10,base,move,completed,base_action,-0.31,-0.31,"[96, 42]","[97, 42]",{},primary_action
+59,10,base,move,completed,base_action,-0.31,-0.31,"[97, 42]","[97, 41]",{},primary_action
+59,7,base,rest,completed,base_action,-0.03,-0.03,"[94, 42]","[94, 42]",{},primary_action
+59,1,base,rest,completed,base_action,-0.03,-0.03,"[97, 41]","[97, 41]",{},primary_action
+59,14,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[63, 86]","[63, 86]",{},primary_action
+59,4,base,move,completed,base_action,-0.31,-0.31,"[97, 42]","[97, 43]",{},primary_action
+59,2,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+59,5,base,move,completed,base_action,-0.31,-0.31,"[58, 84]","[59, 84]",{},primary_action
+59,13,base,move,completed,base_action,-0.31,-0.31,"[93, 42]","[93, 43]",{},primary_action
+59,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+59,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[63, 86]","[63, 86]","{""clay"": -1, ""fiber"": -1}",primary_action
+59,6,base,forage,success,energy_gain,3.6977,2.19766,"[26, 42]","[26, 42]",{},primary_action
+60,1,base,rest,completed,base_action,-0.03,-0.03,"[97, 41]","[97, 41]",{},primary_action
+60,14,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[63, 86]","[63, 86]","{""charcoal"": -1, ""clay"": -1}",primary_action
+60,8,base,move,completed,base_action,-0.31,-0.31,"[63, 86]","[64, 86]",{},primary_action
+60,2,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+60,11,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+60,6,base,move,completed,base_action,-0.31,-0.31,"[26, 42]","[26, 43]",{},primary_action
+60,7,base,share,completed,base_action,-0.17,-0.17,"[94, 42]","[94, 42]",{},primary_action
+60,5,base,forage,success,energy_gain,4.5,3.35,"[59, 84]","[59, 84]",{},primary_action
+60,4,goal,rest,blocked,no_progress,-0.82,-0.12,"[97, 43]","[97, 43]",{},primary_action
+60,10,goal,rest,blocked,no_progress,-0.82,-0.12,"[97, 41]","[97, 41]",{},primary_action
+60,13,base,forage,success,energy_gain,3.5168,2.01685,"[93, 43]","[93, 43]",{},primary_action
+61,2,base,share,completed,base_action,-0.17,-0.17,"[59, 87]","[59, 87]",{},primary_action
+61,4,base,signal,completed,base_action,-0.17,-0.17,"[97, 43]","[97, 43]",{},primary_action
+61,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[63, 86]","[63, 86]","{""ore"": -1, ""stone"": -1}",primary_action
+61,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[59, 84]","[59, 84]","{""artifact:frame"": -1, ""clay"": -1}",primary_action
+61,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+61,8,base,forage,success,energy_gain,4.3221,2.82211,"[64, 86]","[64, 86]",{},primary_action
+61,1,base,move,completed,base_action,-0.31,-0.31,"[97, 41]","[98, 41]",{},primary_action
+61,7,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 42]","[94, 42]","{""clay"": -1}",primary_action
+61,6,base,forage,success,energy_gain,3.2964,1.79644,"[26, 43]","[26, 43]",{},primary_action
+61,10,need,rest,progress,experiment_failure,-0.22,-0.47,"[97, 41]","[97, 41]","{""ore"": -2}",primary_action
+61,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 43]","[93, 43]","{""artifact:frame"": -1, ""grain"": -1}",primary_action
+62,4,base,forage,success,energy_gain,2.9704,1.47042,"[97, 43]","[97, 43]",{},primary_action
+62,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[93, 43]","[93, 43]","{""ore"": -1, ""stone"": -1}",primary_action
+62,1,base,forage,success,energy_gain,4.5,3.35,"[98, 41]","[98, 41]",{},primary_action
+62,14,base,forage,success,energy_gain,1.5013,0.00125,"[63, 86]","[63, 86]",{},primary_action
+62,8,goal,rest,blocked,no_progress,-0.82,-0.12,"[64, 86]","[64, 86]",{},primary_action
+62,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[59, 84]","[59, 84]","{""ore"": -1, ""wood"": -1}",primary_action
+62,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+62,6,base,move,completed,base_action,-0.31,-0.31,"[26, 43]","[26, 44]",{},primary_action
+62,10,base,move,completed,base_action,-0.31,-0.31,"[97, 41]","[97, 40]",{},primary_action
+62,2,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+62,7,base,share,completed,base_action,-0.17,-0.17,"[94, 42]","[94, 42]",{},primary_action
+63,13,base,move,completed,base_action,-0.31,-0.31,"[93, 43]","[94, 43]",{},primary_action
+63,1,base,move,completed,base_action,-0.31,-0.31,"[98, 41]","[98, 40]",{},primary_action
+63,4,base,move,completed,base_action,-0.31,-0.31,"[97, 43]","[98, 43]",{},primary_action
+63,14,base,move,completed,base_action,-0.31,-0.31,"[63, 86]","[63, 87]",{},primary_action
+63,7,base,share,completed,base_action,-0.17,-0.17,"[94, 42]","[94, 42]",{},primary_action
+63,8,base,move,completed,base_action,-0.31,-0.31,"[64, 86]","[65, 86]",{},primary_action
+63,2,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+63,6,base,move,completed,base_action,-0.31,-0.31,"[26, 43]","[26, 44]",{},primary_action
+63,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+63,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[59, 84]","[59, 84]","{""fiber"": -1, ""stone"": -1}",primary_action
+63,10,base,forage,success,energy_gain,3.6783,2.17827,"[97, 40]","[97, 40]",{},primary_action
+64,2,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+64,13,base,forage,success,energy_gain,4.5,3.35,"[94, 43]","[94, 43]",{},primary_action
+64,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[98, 43]","[98, 43]","{""ore"": -1, ""stone"": -1}",primary_action
+64,8,base,forage,success,energy_gain,4.5,3.35,"[65, 86]","[65, 86]",{},primary_action
+64,14,goal,rest,blocked,no_progress,-0.82,-0.12,"[63, 87]","[63, 87]",{},primary_action
+64,5,need,rest,progress,research_gather,0.01,-0.24,"[59, 84]","[59, 84]","{""stone"": 1}",primary_action
+64,1,base,forage,success,energy_gain,4.5,3.35,"[98, 40]","[98, 40]",{},primary_action
+64,7,base,share,completed,base_action,-0.17,-0.17,"[94, 42]","[94, 42]",{},primary_action
+64,6,base,move,completed,base_action,-0.31,-0.31,"[26, 43]","[26, 44]",{},primary_action
+64,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+64,10,base,move,completed,base_action,-0.31,-0.31,"[97, 40]","[97, 39]",{},primary_action
+65,1,base,forage,success,energy_gain,2.7519,1.25189,"[98, 40]","[98, 40]",{},primary_action
+65,4,base,forage,success,energy_gain,3.3501,1.85009,"[98, 43]","[98, 43]",{},primary_action
+65,10,base,forage,success,energy_gain,3.1214,1.62143,"[97, 39]","[97, 39]",{},primary_action
+65,7,base,move,completed,base_action,-0.31,-0.31,"[94, 42]","[94, 41]",{},primary_action
+65,11,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[59, 87]","[59, 87]",{},primary_action
+65,8,base,forage,success,energy_gain,2.7703,1.27027,"[65, 86]","[65, 86]",{},primary_action
+65,6,base,move,completed,base_action,-0.31,-0.31,"[26, 43]","[26, 44]",{},primary_action
+65,14,base,forage,success,energy_gain,3.9706,2.47056,"[63, 87]","[63, 87]",{},primary_action
+65,2,base,rest,completed,base_action,-0.03,-0.03,"[59, 87]","[59, 87]",{},primary_action
+65,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 43]","[94, 43]","{""fiber"": -1, ""grain"": -1}",primary_action
+65,5,base,move,completed,base_action,-0.31,-0.31,"[59, 84]","[60, 84]",{},primary_action
+66,1,base,move,completed,base_action,-0.31,-0.31,"[98, 40]","[98, 41]",{},primary_action
+66,8,base,move,completed,base_action,-0.31,-0.31,"[65, 86]","[65, 87]",{},primary_action
+66,5,base,forage,success,energy_gain,3.356,1.85601,"[60, 84]","[60, 84]",{},primary_action
+66,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[94, 43]","[94, 43]","{""wood"": -1}",primary_action
+66,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+66,15,base,forage,success,energy_gain,4.5,3.35,"[66, 86]","[66, 86]",{},primary_action
+66,14,base,move,completed,base_action,-0.31,-0.31,"[63, 87]","[63, 88]",{},primary_action
+66,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[98, 43]","[98, 43]","{""ore"": -1, ""stone"": -1}",primary_action
+66,7,base,signal,completed,base_action,-0.17,-0.17,"[94, 41]","[94, 41]",{},primary_action
+66,10,need,rest,progress,experiment_failure,-0.22,-0.47,"[97, 39]","[97, 39]","{""ore"": -1, ""stone"": -1}",primary_action
+66,6,base,move,completed,base_action,-0.31,-0.31,"[26, 43]","[25, 43]",{},primary_action
+66,2,base,move,completed,base_action,-0.91,-0.31,"[59, 87]","[59, 88]",{},primary_action
+67,7,base,share,completed,base_action,-0.17,-0.17,"[94, 41]","[94, 41]",{},primary_action
+67,1,base,move,completed,base_action,-0.31,-0.31,"[98, 41]","[99, 41]",{},primary_action
+67,15,base,move,completed,base_action,-0.31,-0.31,"[66, 86]","[66, 87]",{},primary_action
+67,8,goal,rest,blocked,no_progress,-0.82,-0.12,"[65, 87]","[65, 87]",{},primary_action
+67,4,base,move,completed,base_action,-0.31,-0.31,"[98, 43]","[98, 44]",{},primary_action
+67,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+67,14,base,forage,success,energy_gain,4.5,3.35,"[63, 88]","[63, 88]",{},primary_action
+67,10,base,move,completed,base_action,-0.31,-0.31,"[97, 39]","[97, 38]",{},primary_action
+67,6,base,forage,success,energy_gain,2.2431,0.7431,"[25, 42]","[25, 42]",{},primary_action
+67,2,base,move,completed,base_action,-0.91,-0.31,"[59, 87]","[59, 88]",{},primary_action
+67,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""cord"": -1}",primary_action
+67,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 43]","[94, 43]","{""fiber"": -1, ""grain"": -1}",primary_action
+68,15,goal,rest,blocked,no_progress,-0.82,-0.12,"[66, 87]","[66, 87]",{},primary_action
+68,2,base,move,completed,base_action,-0.91,-0.31,"[59, 87]","[59, 88]",{},primary_action
+68,10,base,forage,success,energy_gain,4.0269,2.5269,"[97, 38]","[97, 38]",{},primary_action
+68,6,base,move,completed,base_action,-0.91,-0.31,"[25, 42]","[24, 42]",{},primary_action
+68,4,need,rest,progress,experiment_failure,-0.22,-0.47,"[98, 44]","[98, 44]","{""clay"": -1, ""ore"": -1}",primary_action
+68,8,need,rest,progress,experiment_failure,-0.22,-0.47,"[65, 87]","[65, 87]","{""ore"": -2}",primary_action
+68,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+68,7,base,share,completed,base_action,-0.17,-0.17,"[94, 41]","[94, 41]",{},primary_action
+68,1,base,forage,success,energy_gain,4.4137,2.91372,"[99, 41]","[99, 41]",{},primary_action
+68,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[63, 88]","[63, 88]","{""fiber"": -1, ""ore"": -1}",primary_action
+68,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""fiber"": -1, ""grain"": -1}",primary_action
+68,13,need,rest,progress,research_gather,0.01,-0.24,"[94, 43]","[94, 43]","{""stone"": 1}",primary_action
+69,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[59, 88]",{},primary_action
+69,4,base,signal,completed,base_action,-0.17,-0.17,"[98, 44]","[98, 44]",{},primary_action
+69,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[63, 88]","[63, 88]","{""fiber"": -1}",primary_action
+69,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 43]","[94, 43]","{""herbs"": -1, ""reeds"": -1}",primary_action
+69,1,base,move,completed,base_action,-0.31,-0.31,"[99, 41]","[99, 42]",{},primary_action
+69,7,base,share,completed,base_action,-0.17,-0.17,"[94, 41]","[94, 41]",{},primary_action
+69,8,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[65, 87]","[65, 87]","{""artifact:frame"": 1, ""fiber"": -1, ""wood"": -1}",primary_action
+69,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""ore"": -1, ""stone"": -1}",primary_action
+69,6,base,move,completed,base_action,-0.91,-0.31,"[25, 42]","[24, 42]",{},primary_action
+69,2,base,signal,completed,base_action,-0.77,-0.17,"[59, 87]","[59, 87]",{},primary_action
+69,15,need,rest,progress,experiment_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""fiber"": -1}",primary_action
+69,10,base,move,completed,base_action,-0.31,-0.31,"[97, 38]","[98, 38]",{},primary_action
+70,8,goal,rest,blocked,no_progress,-0.82,-0.12,"[65, 87]","[65, 87]",{},primary_action
+70,7,base,move,completed,base_action,-0.91,-0.31,"[94, 41]","[94, 40]",{},primary_action
+70,14,base,move,completed,base_action,-0.31,-0.31,"[63, 88]","[62, 88]",{},primary_action
+70,10,base,forage,success,energy_gain,4.5,3.35,"[98, 38]","[98, 38]",{},primary_action
+70,4,base,forage,success,energy_gain,4.0997,2.59973,"[98, 44]","[98, 44]",{},primary_action
+70,6,base,rest,completed,base_action,-0.63,-0.03,"[25, 42]","[25, 42]",{},primary_action
+70,15,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[66, 87]","[66, 87]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+70,1,base,forage,success,energy_gain,4.5,3.35,"[99, 42]","[99, 42]",{},primary_action
+70,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 43]","[94, 43]","{""herbs"": -1, ""stone"": -1}",primary_action
+70,11,base,move,completed,base_action,-0.31,-0.31,"[59, 87]","[58, 87]",{},primary_action
+70,2,base,share,completed,base_action,-0.77,-0.17,"[59, 87]","[59, 87]",{},primary_action
+70,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""fiber"": -1}",primary_action
+71,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[65, 87]","[65, 87]","{""artifact:frame"": -2}",primary_action
+71,4,base,move,completed,base_action,-0.31,-0.31,"[98, 44]","[98, 45]",{},primary_action
+71,14,base,forage,success,energy_gain,4.5,3.35,"[62, 88]","[62, 88]",{},primary_action
+71,7,base,forage,success,energy_gain,4.0767,2.57666,"[94, 40]","[94, 40]",{},primary_action
+71,10,base,move,completed,base_action,-0.31,-0.31,"[98, 38]","[98, 39]",{},primary_action
+71,15,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[66, 87]","[66, 87]",{},primary_action
+71,6,base,rest,completed,base_action,-0.63,-0.03,"[25, 42]","[25, 42]",{},primary_action
+71,2,base,move,completed,base_action,-0.91,-0.31,"[59, 87]","[59, 88]",{},primary_action
+71,1,base,move,completed,base_action,-0.31,-0.31,"[99, 42]","[100, 42]",{},primary_action
+71,11,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[58, 86]","[58, 86]","{""charcoal"": -1, ""clay"": -1}",primary_action
+71,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[94, 43]","[94, 43]","{""grain"": -1, ""water"": -1}",primary_action
+71,5,need,rest,progress,research_gather,0.01,-0.24,"[60, 84]","[60, 84]","{""stone"": 1}",primary_action
+72,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[65, 87]","[65, 87]","{""clay"": -2}",primary_action
+72,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""clay"": -1}",primary_action
+72,10,base,forage,success,energy_gain,4.5,3.35,"[98, 39]","[98, 39]",{},primary_action
+72,6,base,rest,completed,base_action,-0.63,-0.03,"[25, 42]","[25, 42]",{},primary_action
+72,11,base,share,completed,base_action,-2.17,-2.17,"[58, 86]","[58, 86]",{},primary_action
+72,2,base,rest,completed,base_action,-0.63,-0.03,"[59, 87]","[59, 87]",{},primary_action
+72,4,base,forage,success,energy_gain,3.52,2.01999,"[98, 45]","[98, 45]",{},primary_action
+72,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""charcoal"": -1}",primary_action
+72,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 88]","[62, 88]","{""fiber"": -1}",primary_action
+72,13,need,rest,progress,research_travel,0.105,-0.145,"[94, 43]","[93, 43]",{},primary_action
+72,5,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[60, 84]","[60, 84]","{""ceramic"": 1, ""clay"": -1}",primary_action
+72,7,base,move,completed,base_action,-0.31,-0.31,"[94, 40]","[95, 40]",{},primary_action
+73,6,base,rest,completed,base_action,-0.63,-0.03,"[25, 42]","[25, 42]",{},primary_action
+73,4,base,move,completed,base_action,-0.31,-0.31,"[98, 45]","[97, 45]",{},primary_action
+73,10,base,move,completed,base_action,-0.31,-0.31,"[98, 39]","[99, 39]",{},primary_action
+73,7,base,signal,completed,base_action,-0.17,-0.17,"[95, 40]","[95, 40]",{},primary_action
+73,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""stone"": -1, ""wood"": -1}",primary_action
+73,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[65, 87]","[65, 87]","{""cord"": -1}",primary_action
+73,2,base,move,completed,base_action,-0.91,-0.31,"[59, 87]","[58, 87]",{},primary_action
+73,1,goal,rest,blocked,no_progress,-0.82,-0.12,"[100, 42]","[100, 42]",{},primary_action
+73,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 88]","[62, 88]","{""clay"": -1}",primary_action
+73,11,base,move,completed,base_action,-0.31,-0.31,"[58, 86]","[59, 86]",{},primary_action
+73,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""fiber"": -1, ""grain"": -1}",primary_action
+73,13,hypothesis,rest,progress,research_gather,0.01,-0.24,"[93, 43]","[93, 43]","{""stone"": 1}",primary_action
+74,11,base,forage,success,energy_gain,2.9241,1.42415,"[59, 86]","[59, 86]",{},primary_action
+74,10,base,forage,success,energy_gain,4.5,3.35,"[99, 39]","[99, 39]",{},primary_action
+74,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""ceramic"": -1}",primary_action
+74,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[97, 45]","[97, 45]","{""basket"": -1}",primary_action
+74,13,need,rest,progress,experiment_failure,-0.22,-0.47,"[93, 43]","[93, 43]","{""stone"": -1}",primary_action
+74,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[65, 87]","[65, 87]","{""clay"": -1, ""fiber"": -1}",primary_action
+74,7,base,forage,success,energy_gain,4.5,3.35,"[95, 40]","[95, 40]",{},primary_action
+74,14,need,rest,progress,research_gather,0.01,-0.24,"[62, 88]","[62, 88]","{""stone"": 1}",primary_action
+74,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""herbs"": -1}",primary_action
+74,2,base,forage,success,energy_gain,2.5237,1.02372,"[58, 86]","[58, 86]",{},primary_action
+74,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""clay"": -1, ""cord"": -1}",primary_action
+75,2,base,move,completed,base_action,-0.91,-0.31,"[58, 86]","[57, 86]",{},primary_action
+75,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 84]","[60, 84]","{""ore"": -1}",primary_action
+75,13,hypothesis,rest,progress,research_travel,0.105,-0.145,"[93, 43]","[93, 42]",{},primary_action
+75,4,base,forage,success,energy_gain,3.7251,2.22505,"[97, 45]","[97, 45]",{},primary_action
+75,11,base,move,completed,base_action,-0.31,-0.31,"[59, 86]","[58, 86]",{},primary_action
+75,10,base,forage,success,energy_gain,2.7268,1.2268,"[99, 39]","[99, 39]",{},primary_action
+75,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[62, 88]","[62, 88]","{""ore"": -1, ""stone"": -1}",primary_action
+75,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""herbs"": -1}",primary_action
+75,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""fiber"": -2}",primary_action
+75,8,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[65, 87]","[65, 87]","{""grain"": -1}",primary_action
+75,7,base,forage,success,energy_gain,3.3533,1.85335,"[95, 40]","[95, 40]",{},primary_action
+76,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""reeds"": -1}",primary_action
+76,2,base,forage,success,energy_gain,1.9668,0.46682,"[57, 85]","[57, 85]",{},primary_action
+76,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""fiber"": -1, ""grain"": -1}",primary_action
+76,8,hypothesis,rest,success,hypothesis_success,1.03,-0.47,"[65, 87]","[65, 87]","{""charcoal"": 1, ""fiber"": -1}",primary_action
+76,13,need,rest,progress,research_gather,0.01,-0.24,"[93, 42]","[93, 42]","{""stone"": 1}",primary_action
+76,14,need,rest,progress,research_travel,0.105,-0.145,"[62, 88]","[61, 88]",{},primary_action
+76,10,base,move,completed,base_action,-0.31,-0.31,"[99, 39]","[100, 39]",{},primary_action
+76,4,base,move,completed,base_action,-0.31,-0.31,"[97, 45]","[96, 45]",{},primary_action
+76,5,base,share,completed,base_action,-0.17,-0.17,"[60, 84]","[60, 84]",{},primary_action
+76,7,base,move,completed,base_action,-0.31,-0.31,"[95, 40]","[95, 41]",{},primary_action
+76,11,base,rest,completed,base_action,-0.03,-0.03,"[58, 86]","[58, 86]",{},primary_action
+77,14,need,rest,progress,experiment_failure,-0.22,-0.47,"[61, 88]","[61, 88]","{""ore"": -1}",primary_action
+77,7,base,move,completed,base_action,-0.31,-0.31,"[95, 41]","[94, 41]",{},primary_action
+77,1,base,forage,success,energy_gain,4.5,3.35,"[100, 42]","[100, 42]",{},primary_action
+77,2,base,share,completed,base_action,-0.77,-0.17,"[57, 85]","[57, 85]",{},primary_action
+77,11,base,move,completed,base_action,-0.31,-0.31,"[58, 86]","[58, 85]",{},primary_action
+77,5,base,move,completed,base_action,-0.31,-0.31,"[60, 84]","[60, 83]",{},primary_action
+77,8,base,forage,success,energy_gain,4.5,3.35,"[65, 87]","[65, 87]",{},primary_action
+77,10,base,signal,completed,base_action,-0.17,-0.17,"[100, 39]","[100, 39]",{},primary_action
+77,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[96, 45]","[96, 45]","{""clay"": -1, ""fiber"": -1}",primary_action
+77,15,base,forage,success,energy_gain,4.5,3.35,"[66, 87]","[66, 87]",{},primary_action
+77,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 42]","[93, 42]","{""stone"": -1}",primary_action
+78,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""clay"": -1}",primary_action
+78,7,base,forage,success,energy_gain,2.6887,1.18866,"[94, 41]","[94, 41]",{},primary_action
+78,2,base,rest,completed,base_action,-0.63,-0.03,"[57, 85]","[57, 85]",{},primary_action
+78,5,base,forage,success,energy_gain,4.1398,2.63985,"[60, 83]","[60, 83]",{},primary_action
+78,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""fiber"": -1, ""grain"": -1}",primary_action
+78,13,need,rest,progress,research_travel,0.105,-0.145,"[93, 42]","[93, 41]",{},primary_action
+78,8,base,share,completed,base_action,-0.17,-0.17,"[65, 87]","[65, 87]",{},primary_action
+78,4,base,forage,success,energy_gain,4.5,3.35,"[96, 45]","[96, 45]",{},primary_action
+78,14,base,move,completed,base_action,-0.31,-0.31,"[61, 88]","[62, 88]",{},primary_action
+78,10,base,forage,success,energy_gain,4.0946,2.59463,"[100, 39]","[100, 39]",{},primary_action
+78,11,goal,rest,blocked,no_progress,-0.82,-0.12,"[58, 85]","[58, 85]",{},primary_action
+79,5,need,rest,progress,experiment_failure,-0.22,-0.47,"[60, 83]","[60, 83]","{""fiber"": -1}",primary_action
+79,10,base,move,completed,base_action,-0.31,-0.31,"[100, 39]","[101, 39]",{},primary_action
+79,7,base,move,completed,base_action,-0.31,-0.31,"[94, 41]","[93, 41]",{},primary_action
+79,11,base,rest,completed,base_action,-0.03,-0.03,"[58, 85]","[58, 85]",{},primary_action
+79,2,base,forage,completed,base_action,-0.6839,-0.08391,"[57, 85]","[57, 85]",{},primary_action
+79,8,base,share,completed,base_action,-0.17,-0.17,"[65, 87]","[65, 87]",{},primary_action
+79,13,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[93, 41]","[93, 41]","{""grain"": -1}",primary_action
+79,14,base,move,completed,base_action,-0.31,-0.31,"[62, 88]","[62, 89]",{},primary_action
+79,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""fiber"": -1, ""grain"": -1}",primary_action
+79,4,base,move,completed,base_action,-0.31,-0.31,"[96, 45]","[95, 45]",{},primary_action
+79,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""herbs"": -1}",primary_action
+80,4,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[95, 45]","[95, 45]","{""clay"": -1, ""fiber"": -1}",primary_action
+80,11,base,move,completed,base_action,-0.31,-0.31,"[58, 85]","[59, 85]",{},primary_action
+80,1,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[100, 42]","[100, 42]","{""herbs"": -1, ""ore"": -1}",primary_action
+80,14,goal,rest,blocked,no_progress,-0.82,-0.12,"[62, 89]","[62, 89]",{},primary_action
+80,15,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[66, 87]","[66, 87]","{""herbs"": -1, ""ore"": -1}",primary_action
+80,13,need,rest,progress,research_gather,0.01,-0.24,"[93, 41]","[93, 41]","{""stone"": 1}",primary_action
+80,2,base,rest,completed,base_action,-0.63,-0.03,"[57, 85]","[57, 85]",{},primary_action
+80,8,base,rest,completed,base_action,-0.03,-0.03,"[65, 87]","[65, 87]",{},primary_action
+80,5,hypothesis,rest,progress,hypothesis_failure,-0.22,-0.47,"[60, 83]","[60, 83]","{""fiber"": -1, ""grain"": -1}",primary_action
+80,7,base,forage,success,energy_gain,3.1556,1.65558,"[93, 41]","[93, 41]",{},primary_action
+80,10,base,move,completed,base_action,-0.31,-0.31,"[100, 39]","[101, 39]",{},primary_action

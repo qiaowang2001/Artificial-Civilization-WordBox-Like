@@ -1,0 +1,13 @@
+{
+  "tick": 80,
+  "population": 11,
+  "primary_actions": 1077,
+  "skill_executor_events": 306,
+  "primary_statuses": {
+    "progress": 284,
+    "completed": 535,
+    "success": 216,
+    "blocked": 42
+  },
+  "scope": "primary_action_and_skill_executor_only; legacy background systems not globally audited"
+}
