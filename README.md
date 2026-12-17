@@ -1,7 +1,3 @@
-# Word-Box-Like
-
-Godot_v4.8-stable_win64
-
 # **Artificial Civilization 项目完整开发回顾与功能说明**
 
 版本范围：v0.1–v3.6 ｜ Python + Godot 4 ｜ 人工生命、多智能体、开放式技术与文明演化
